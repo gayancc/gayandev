@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; padding: 0; background: #08090C; }
+  * { box-sizing: border-box; }
+  a { color: #4DA3FF; text-decoration: none; }
+  a:hover { color: #45E0D0; }
+  :focus-visible { outline: 2px solid #45E0D0; outline-offset: 3px; border-radius: 4px; }
+  @keyframes auroraDrift { 0%,100% { transform: translate3d(-4%, 0, 0) scale(1); } 50% { transform: translate3d(6%, -3%, 0) scale(1.12); } }
+  @keyframes caret { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes nudge { 0%,100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 120ms !important; }
+  }
+</style>
+</helmet>
+
+<div style="position: relative; min-height: 100vh; background: #08090C; color: #EDEFF2; font-family: 'Space Grotesk', system-ui, sans-serif; overflow-x: hidden;">
+
+  <a href="#main" style="position: absolute; left: -9999px; top: 12px; z-index: 100; padding: 10px 16px; background: #4DA3FF; color: #05060A; font-weight: 600; border-radius: 999px;" style-focus="left: 12px;">Skip to content</a>
+
+  <div data-cursor="1" style="position: fixed; top: 0; left: 0; width: 460px; height: 460px; margin: -230px 0 0 -230px; border-radius: 50%; background: radial-gradient(circle, rgba(77,163,255,0.16), rgba(69,224,208,0.06) 42%, transparent 68%); pointer-events: none; z-index: 1; opacity: 0; transition: opacity 400ms ease;"></div>
+
+  <div style="position: fixed; inset: 0; pointer-events: none; z-index: 2; opacity: 0.16; background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.15'/%3E%3C/svg%3E&quot;);"></div>
+
+  <nav aria-label="Primary" style="position: fixed; top: 0; left: 0; right: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px clamp(20px, 5vw, 64px); background: rgba(8,9,12,0.72); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.07);">
+    <a href="#top" style="display: flex; align-items: center; gap: 10px; color: #EDEFF2; font-weight: 700; letter-spacing: -0.02em;">
+      <span style="display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, #4DA3FF, #45E0D0); color: #05060A; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700;">GR</span>
+      <span style="font-size: 15px;">Gayan Ranasinghe</span>
+    </a>
+    <div style="display: flex; align-items: center; gap: clamp(8px, 2vw, 26px); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase;">
+      <a data-nav="about" href="#about" style="color: #8A9099; padding: 6px 2px; border-bottom: 1px solid transparent; transition: color 220ms ease, border-color 220ms ease;" style-hover="color: #EDEFF2;">About</a>
+      <a data-nav="skills" href="#skills" style="color: #8A9099; padding: 6px 2px; border-bottom: 1px solid transparent; transition: color 220ms ease, border-color 220ms ease;" style-hover="color: #EDEFF2;">Skills</a>
+      <a data-nav="work" href="#work" style="color: #8A9099; padding: 6px 2px; border-bottom: 1px solid transparent; transition: color 220ms ease, border-color 220ms ease;" style-hover="color: #EDEFF2;">Work</a>
+      <a data-nav="projects" href="#projects" style="color: #8A9099; padding: 6px 2px; border-bottom: 1px solid transparent; transition: color 220ms ease, border-color 220ms ease;" style-hover="color: #EDEFF2;">Projects</a>
+      <a data-nav="contact" href="#contact" style="color: #05060A; background: #EDEFF2; border-radius: 999px; padding: 8px 16px; font-weight: 700; transition: transform 220ms cubic-bezier(0.2,0.8,0.2,1), background 220ms ease;" style-hover="background: #45E0D0; transform: translateY(-2px);">Contact</a>
+    </div>
+  </nav>
+
+  <main id="main" style="position: relative; z-index: 3;">
+
+    <section id="top" data-screen-label="Hero" style="position: relative; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 140px clamp(20px, 5vw, 64px) 80px; overflow: hidden;">
+      <div style="position: absolute; top: -18%; left: 8%; width: 62vw; height: 62vw; max-width: 900px; max-height: 900px; border-radius: 50%; filter: blur(90px); opacity: 0.5; background: radial-gradient(circle at 35% 35%, rgba(77,163,255,0.55), transparent 62%), radial-gradient(circle at 70% 60%, rgba(69,224,208,0.4), transparent 60%); animation: auroraDrift 22s ease-in-out infinite; pointer-events: none;"></div>
+
+      <div style="position: relative; width: 100%; max-width: 1240px; margin: 0 auto;">
+        <div data-reveal="up" style="display: flex; align-items: center; gap: 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.28em; text-transform: uppercase; color: #45E0D0; opacity: 0; transform: translateY(18px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+          <span style="width: 44px; height: 1px; background: #45E0D0;"></span>
+          Technical Lead
+        </div>
+
+        <h1 style="margin: 26px 0 0; font-size: clamp(52px, 9.5vw, 148px); line-height: 0.9; font-weight: 700; letter-spacing: -0.045em; text-wrap: balance;">
+          <span data-reveal="up" data-delay="60" style="display: block; opacity: 0; transform: translateY(28px); transition: opacity 800ms cubic-bezier(0.2,0.8,0.2,1), transform 800ms cubic-bezier(0.2,0.8,0.2,1);">Gayan</span>
+          <span data-reveal="up" data-delay="140" style="display: block; opacity: 0; transform: translateY(28px); transition: opacity 800ms cubic-bezier(0.2,0.8,0.2,1), transform 800ms cubic-bezier(0.2,0.8,0.2,1); background-image: linear-gradient(100deg, #4DA3FF, #45E0D0 60%, #9FB4C7); -webkit-background-clip: text; background-clip: text; color: transparent;">Ranasinghe</span>
+        </h1>
+
+        <p data-reveal="up" data-delay="220" style="margin: 34px 0 0; max-width: 640px; font-family: 'JetBrains Mono', monospace; font-size: clamp(13px, 1.5vw, 15px); line-height: 1.75; color: #9AA2AC; opacity: 0; transform: translateY(20px); transition: opacity 800ms cubic-bezier(0.2,0.8,0.2,1), transform 800ms cubic-bezier(0.2,0.8,0.2,1);">
+          <span data-typed="1" style="color: #EDEFF2;"></span><span style="display: inline-block; width: 9px; height: 1.05em; margin-left: 2px; vertical-align: -0.15em; background: #45E0D0; animation: caret 1.1s step-end infinite;"></span>
+        </p>
+
+        <div data-reveal="up" data-delay="300" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 44px; opacity: 0; transform: translateY(20px); transition: opacity 800ms cubic-bezier(0.2,0.8,0.2,1), transform 800ms cubic-bezier(0.2,0.8,0.2,1);">
+          <a data-magnetic="1" href="#contact" style="display: inline-flex; align-items: center; gap: 10px; padding: 15px 28px; border-radius: 999px; background: #4DA3FF; color: #05060A; font-weight: 700; font-size: 14.5px; transition: background 220ms ease, box-shadow 320ms ease;" style-hover="background: #45E0D0; box-shadow: 0 14px 42px rgba(69,224,208,0.32);">Get in touch <span aria-hidden="true">→</span></a>
+          <a data-magnetic="1" href="https://github.com/gayan85" target="_blank" rel="noreferrer" style="display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); color: #EDEFF2; font-weight: 600; font-size: 14.5px; transition: border-color 220ms ease, background 220ms ease;" style-hover="border-color: #45E0D0; background: rgba(69,224,208,0.08);">GitHub</a>
+          <a href="#" style="display: inline-flex; align-items: center; gap: 8px; padding: 15px 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #8A9099;" style-hover="color: #EDEFF2;">Résumé</a>
+        </div>
+
+        <div data-reveal="up" data-delay="380" style="display: flex; flex-wrap: wrap; gap: 22px 30px; margin-top: 56px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,0.08); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0; transform: translateY(20px); transition: opacity 800ms cubic-bezier(0.2,0.8,0.2,1), transform 800ms cubic-bezier(0.2,0.8,0.2,1);">
+          <a href="https://www.facebook.com/roxcon85" target="_blank" rel="noreferrer" style="color: #8A9099;" style-hover="color: #45E0D0;">Facebook</a>
+          <a href="https://twitter.com/gayancc" target="_blank" rel="noreferrer" style="color: #8A9099;" style-hover="color: #45E0D0;">LinkedIn</a>
+          <a href="https://twitter.com/gayancc" target="_blank" rel="noreferrer" style="color: #8A9099;" style-hover="color: #45E0D0;">Twitter</a>
+          <a href="https://github.com/gayan85" target="_blank" rel="noreferrer" style="color: #8A9099;" style-hover="color: #45E0D0;">GitHub</a>
+          <a href="https://stackoverflow.com/users/301502/gayan?tab=profile" target="_blank" rel="noreferrer" style="color: #8A9099;" style-hover="color: #45E0D0;">Stack Overflow</a>
+        </div>
+      </div>
+
+      <div aria-hidden="true" style="position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.3em; color: #5C636D;">
+        Scroll
+        <span style="width: 1px; height: 34px; background: linear-gradient(#45E0D0, transparent); animation: nudge 2.6s ease-in-out infinite;"></span>
+      </div>
+    </section>
+
+    <section id="about" data-screen-label="About" style="position: relative; padding: clamp(80px, 11vh, 140px) clamp(20px, 5vw, 64px);">
+      <div style="width: 100%; max-width: 1240px; margin: 0 auto;">
+        <div data-reveal="up" style="display: flex; align-items: baseline; gap: 18px; margin-bottom: 54px; opacity: 0; transform: translateY(20px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.28em; color: #45E0D0;">01 / INTRODUCTION</span>
+          <span style="flex: 1; height: 1px; background: rgba(255,255,255,0.1);"></span>
+        </div>
+
+        <div style="display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start;">
+          <div data-reveal="up" style="grid-column: span 2; min-width: 0; padding: clamp(26px, 3vw, 44px); border-radius: 30px; border: 1px solid rgba(255,255,255,0.08); background: linear-gradient(150deg, rgba(255,255,255,0.05), rgba(255,255,255,0.015)); opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <h2 style="margin: 0 0 22px; font-size: clamp(30px, 4vw, 50px); line-height: 1.05; letter-spacing: -0.035em; font-weight: 600;">About me</h2>
+            <p style="margin: 0; font-size: clamp(16px, 1.7vw, 20px); line-height: 1.62; color: #B7BEC7; text-wrap: pretty;">A proficient C# Developer with more experience delivering code to a consistently high standard, I am committed to further improving my web development skills. My extensive knowledge helps to inform practical solutions which are deployed with the utmost efficiency. Supported by a proven track record of developing .NET applications, I am seeking a role which capitalises on my existing capabilities and helps to expand my skills.</p>
+
+            <div style="display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top: 34px;">
+              <div style="padding: 16px 18px; border-radius: 18px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03);">
+                <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #6F7681;">Age</p>
+                <p style="margin: 9px 0 0; font-size: 17px; font-weight: 600;">34</p>
+              </div>
+              <div style="padding: 16px 18px; border-radius: 18px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03);">
+                <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #6F7681;">Residence</p>
+                <p style="margin: 9px 0 0; font-size: 17px; font-weight: 600;">Sri Lanka</p>
+              </div>
+              <div style="padding: 16px 18px; border-radius: 18px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03);">
+                <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #6F7681;">Freelance</p>
+                <p style="margin: 9px 0 0; font-size: 17px; font-weight: 600; color: #45E0D0;">Available</p>
+              </div>
+              <div style="padding: 16px 18px; border-radius: 18px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03);">
+                <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #6F7681;">Address</p>
+                <p style="margin: 9px 0 0; font-size: 17px; font-weight: 600;">Richmond hills, Canada</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal="up" data-delay="90" style="min-width: 0; display: flex; flex-direction: column; gap: 18px; opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <div data-tilt="1" style="position: relative; overflow: hidden; border-radius: 30px; border: 1px solid rgba(255,255,255,0.1); transform-style: preserve-3d; transition: transform 320ms cubic-bezier(0.2,0.8,0.2,1);">
+              <img src="public/images/me.jpg" alt="Gayan Ranasinghe" style="display: block; width: 100%; height: 320px; object-fit: cover; filter: saturate(0.85) contrast(1.05);" />
+              <div style="position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(8,9,12,0.85));"></div>
+              <div style="position: absolute; bottom: 18px; left: 20px; right: 20px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #C7CED6;">Technical Lead</div>
+            </div>
+
+            <a href="https://stackexchange.com/users/114702" target="_blank" rel="noreferrer" style="display: block; padding: 20px; border-radius: 26px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); transition: border-color 240ms ease, transform 240ms cubic-bezier(0.2,0.8,0.2,1);" style-hover="border-color: #45E0D0; transform: translateY(-3px);">
+              <p style="margin: 0 0 4px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #6F7681;">Stack Exchange</p>
+              <p style="margin: 0 0 14px; font-size: 14px; color: #B7BEC7;">Community contributions and developer profile.</p>
+              <img src="https://stackexchange.com/users/flair/114702.png?theme=dark" alt="profile for Gayan on Stack Exchange, a network of free, community-driven Q&amp;A sites" width="208" height="58" style="display: block; border-radius: 8px;" />
+            </a>
+          </div>
+        </div>
+
+        <div style="display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 30px;">
+          <div data-reveal="up" data-delay="40" style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 22px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(20px); transition: opacity 650ms cubic-bezier(0.2,0.8,0.2,1), transform 650ms cubic-bezier(0.2,0.8,0.2,1);">
+            <span style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none; border-radius: 13px; background: rgba(77,163,255,0.14); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4DA3FF;">01</span>
+            <p style="margin: 0; font-size: 14.5px; color: #B7BEC7;">1000 Albumes Listened</p>
+          </div>
+          <div data-reveal="up" data-delay="90" style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 22px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(20px); transition: opacity 650ms cubic-bezier(0.2,0.8,0.2,1), transform 650ms cubic-bezier(0.2,0.8,0.2,1);">
+            <span style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none; border-radius: 13px; background: rgba(69,224,208,0.14); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #45E0D0;">02</span>
+            <p style="margin: 0; font-size: 14.5px; color: #B7BEC7;">1M line of code compiled</p>
+          </div>
+          <div data-reveal="up" data-delay="140" style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 22px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(20px); transition: opacity 650ms cubic-bezier(0.2,0.8,0.2,1), transform 650ms cubic-bezier(0.2,0.8,0.2,1);">
+            <span style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none; border-radius: 13px; background: rgba(77,163,255,0.14); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #4DA3FF;">03</span>
+            <p style="margin: 0; font-size: 14.5px; color: #B7BEC7;">2M beers</p>
+          </div>
+          <div data-reveal="up" data-delay="190" style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 22px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(20px); transition: opacity 650ms cubic-bezier(0.2,0.8,0.2,1), transform 650ms cubic-bezier(0.2,0.8,0.2,1);">
+            <span style="display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none; border-radius: 13px; background: rgba(69,224,208,0.14); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #45E0D0;">04</span>
+            <p style="margin: 0; font-size: 14.5px; color: #B7BEC7;">Servived from Covid-19</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" data-screen-label="Skills" style="position: relative; padding: clamp(80px, 11vh, 140px) clamp(20px, 5vw, 64px); background: linear-gradient(180deg, transparent, rgba(77,163,255,0.045), transparent);">
+      <div style="width: 100%; max-width: 1240px; margin: 0 auto;">
+        <div data-reveal="up" style="display: flex; align-items: baseline; gap: 18px; margin-bottom: 54px; opacity: 0; transform: translateY(20px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.28em; color: #45E0D0;">02 / SKILLS</span>
+          <span style="flex: 1; height: 1px; background: rgba(255,255,255,0.1);"></span>
+        </div>
+
+        <div style="display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+
+          <div data-reveal="up" style="min-width: 0; padding: 30px; border-radius: 28px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <h3 style="margin: 0 0 26px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em;">Proficiency</h3>
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+              <div>
+                <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #B7BEC7; margin-bottom: 9px;"><span>Database</span><span style="color: #6F7681;">90%</span></div>
+                <div style="height: 5px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden;"><div data-bar="90" style="width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #4DA3FF, #45E0D0); transition: width 1100ms cubic-bezier(0.2,0.8,0.2,1);"></div></div>
+              </div>
+              <div>
+                <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #B7BEC7; margin-bottom: 9px;"><span>Backend Development</span><span style="color: #6F7681;">95%</span></div>
+                <div style="height: 5px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden;"><div data-bar="95" style="width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #4DA3FF, #45E0D0); transition: width 1100ms cubic-bezier(0.2,0.8,0.2,1);"></div></div>
+              </div>
+              <div>
+                <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #B7BEC7; margin-bottom: 9px;"><span>Photoshop</span><span style="color: #6F7681;">75%</span></div>
+                <div style="height: 5px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden;"><div data-bar="75" style="width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #4DA3FF, #45E0D0); transition: width 1100ms cubic-bezier(0.2,0.8,0.2,1);"></div></div>
+              </div>
+              <div>
+                <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #B7BEC7; margin-bottom: 9px;"><span>Music</span><span style="color: #6F7681;">50%</span></div>
+                <div style="height: 5px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden;"><div data-bar="50" style="width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #4DA3FF, #45E0D0); transition: width 1100ms cubic-bezier(0.2,0.8,0.2,1);"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal="up" data-delay="80" style="min-width: 0; padding: 30px; border-radius: 28px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <h3 style="margin: 0 0 26px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em;">Languages</h3>
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+              <div>
+                <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #B7BEC7; margin-bottom: 9px;"><span>C#</span><span style="color: #6F7681;">90%</span></div>
+                <div style="height: 5px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden;"><div data-bar="90" style="width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #45E0D0, #4DA3FF); transition: width 1100ms cubic-bezier(0.2,0.8,0.2,1);"></div></div>
+              </div>
+              <div>
+                <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #B7BEC7; margin-bottom: 9px;"><span>Sql</span><span style="color: #6F7681;">70%</span></div>
+                <div style="height: 5px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden;"><div data-bar="70" style="width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #45E0D0, #4DA3FF); transition: width 1100ms cubic-bezier(0.2,0.8,0.2,1);"></div></div>
+              </div>
+              <div>
+                <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #B7BEC7; margin-bottom: 9px;"><span>Javascript</span><span style="color: #6F7681;">85%</span></div>
+                <div style="height: 5px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden;"><div data-bar="85" style="width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #45E0D0, #4DA3FF); transition: width 1100ms cubic-bezier(0.2,0.8,0.2,1);"></div></div>
+              </div>
+              <div>
+                <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #B7BEC7; margin-bottom: 9px;"><span>Python</span><span style="color: #6F7681;">60%</span></div>
+                <div style="height: 5px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden;"><div data-bar="60" style="width: 0; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #45E0D0, #4DA3FF); transition: width 1100ms cubic-bezier(0.2,0.8,0.2,1);"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal="up" data-delay="160" style="min-width: 0; padding: 30px; border-radius: 28px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <h3 style="margin: 0 0 26px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em;">Coding</h3>
+            <div style="display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));">
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
+                <div style="position: relative; width: 88px; height: 88px;">
+                  <svg viewBox="0 0 88 88" style="width: 88px; height: 88px; transform: rotate(-90deg);"><circle cx="44" cy="44" r="38" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="6"></circle><circle data-ring="90" cx="44" cy="44" r="38" fill="none" stroke="#4DA3FF" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.76" stroke-dashoffset="238.76" style="transition: stroke-dashoffset 1200ms cubic-bezier(0.2,0.8,0.2,1);"></circle></svg>
+                  <span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #EDEFF2;">90%</span>
+                </div>
+                <p style="margin: 0; font-size: 12.5px; line-height: 1.4; color: #B7BEC7;">ASP.NET CORE</p>
+              </div>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
+                <div style="position: relative; width: 88px; height: 88px;">
+                  <svg viewBox="0 0 88 88" style="width: 88px; height: 88px; transform: rotate(-90deg);"><circle cx="44" cy="44" r="38" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="6"></circle><circle data-ring="55" cx="44" cy="44" r="38" fill="none" stroke="#45E0D0" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.76" stroke-dashoffset="238.76" style="transition: stroke-dashoffset 1200ms cubic-bezier(0.2,0.8,0.2,1);"></circle></svg>
+                  <span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #EDEFF2;">55%</span>
+                </div>
+                <p style="margin: 0; font-size: 12.5px; line-height: 1.4; color: #B7BEC7;">PHP / MYSQL</p>
+              </div>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
+                <div style="position: relative; width: 88px; height: 88px;">
+                  <svg viewBox="0 0 88 88" style="width: 88px; height: 88px; transform: rotate(-90deg);"><circle cx="44" cy="44" r="38" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="6"></circle><circle data-ring="85" cx="44" cy="44" r="38" fill="none" stroke="#4DA3FF" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.76" stroke-dashoffset="238.76" style="transition: stroke-dashoffset 1200ms cubic-bezier(0.2,0.8,0.2,1);"></circle></svg>
+                  <span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #EDEFF2;">85%</span>
+                </div>
+                <p style="margin: 0; font-size: 12.5px; line-height: 1.4; color: #B7BEC7;">Angular / JavaScript</p>
+              </div>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
+                <div style="position: relative; width: 88px; height: 88px;">
+                  <svg viewBox="0 0 88 88" style="width: 88px; height: 88px; transform: rotate(-90deg);"><circle cx="44" cy="44" r="38" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="6"></circle><circle data-ring="85" cx="44" cy="44" r="38" fill="none" stroke="#45E0D0" stroke-width="6" stroke-linecap="round" stroke-dasharray="238.76" stroke-dashoffset="238.76" style="transition: stroke-dashoffset 1200ms cubic-bezier(0.2,0.8,0.2,1);"></circle></svg>
+                  <span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #EDEFF2;">85%</span>
+                </div>
+                <p style="margin: 0; font-size: 12.5px; line-height: 1.4; color: #B7BEC7;">Desktop Application Development</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal="up" data-delay="240" style="min-width: 0; padding: 30px; border-radius: 28px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <h3 style="margin: 0 0 26px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em;">Knowledge</h3>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <span style="padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C7CED6;">Website hosting</span>
+              <span style="padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C7CED6;">CI/ CD Azue, Jenkins, Aws</span>
+              <span style="padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C7CED6;">Architectural Design Pattern</span>
+              <span style="padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C7CED6;">Project Management</span>
+              <span style="padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C7CED6;">Modern and mobile-ready</span>
+              <span style="padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C7CED6;">Graphics and animations</span>
+              <span style="padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C7CED6;">Search engine marketing</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="work" data-screen-label="Experience" style="position: relative; padding: clamp(80px, 11vh, 140px) clamp(20px, 5vw, 64px);">
+      <div style="width: 100%; max-width: 1240px; margin: 0 auto;">
+        <div data-reveal="up" style="display: flex; align-items: baseline; gap: 18px; margin-bottom: 54px; opacity: 0; transform: translateY(20px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.28em; color: #45E0D0;">03 / EXPERIENCE</span>
+          <span style="flex: 1; height: 1px; background: rgba(255,255,255,0.1);"></span>
+        </div>
+
+        <div style="display: flex; flex-direction: column;">
+          <div data-reveal="left" style="display: grid; gap: 8px 34px; grid-template-columns: minmax(120px, 190px) 1fr; align-items: start; padding: 30px 0; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0; transform: translateX(-24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);" style-hover="background: rgba(255,255,255,0.02);">
+            <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: 0.1em; color: #45E0D0;">2020 — Present</p>
+            <div style="min-width: 0;">
+              <h3 style="margin: 0; font-size: clamp(22px, 2.6vw, 32px); font-weight: 600; letter-spacing: -0.03em;">Lead Software Engineer</h3>
+              <p style="margin: 7px 0 0; font-size: 15px; color: #8A9099;">Paymate Software Corporation, Canada</p>
+              <p style="margin: 14px 0 0; max-width: 620px; font-size: 16px; line-height: 1.6; color: #B7BEC7;">Collaborate with development teams on the execution of development tasks.</p>
+            </div>
+          </div>
+          <div data-reveal="left" data-delay="80" style="display: grid; gap: 8px 34px; grid-template-columns: minmax(120px, 190px) 1fr; align-items: start; padding: 30px 0; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0; transform: translateX(-24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);" style-hover="background: rgba(255,255,255,0.02);">
+            <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: 0.1em; color: #6F7681;">2015 — 2019</p>
+            <div style="min-width: 0;">
+              <h3 style="margin: 0; font-size: clamp(22px, 2.6vw, 32px); font-weight: 600; letter-spacing: -0.03em;">Tech Lead</h3>
+              <p style="margin: 7px 0 0; font-size: 15px; color: #8A9099;">Google Inc.</p>
+              <p style="margin: 14px 0 0; max-width: 620px; font-size: 16px; line-height: 1.6; color: #B7BEC7;">SaaS based web and mobile application designed to help construction teams schedule, organize, and manage their work.</p>
+            </div>
+          </div>
+          <div data-reveal="left" data-delay="160" style="display: grid; gap: 8px 34px; grid-template-columns: minmax(120px, 190px) 1fr; align-items: start; padding: 30px 0; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0; transform: translateX(-24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);" style-hover="background: rgba(255,255,255,0.02);">
+            <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: 0.1em; color: #6F7681;">2014 — 2015</p>
+            <div style="min-width: 0;">
+              <h3 style="margin: 0; font-size: clamp(22px, 2.6vw, 32px); font-weight: 600; letter-spacing: -0.03em;">Software Engineer</h3>
+              <p style="margin: 7px 0 0; font-size: 15px; color: #8A9099;">Creo 360.</p>
+              <p style="margin: 14px 0 0; max-width: 620px; font-size: 16px; line-height: 1.6; color: #B7BEC7;">Developed CMS solution for canadian client. Exacttartget salesforce api intergration and development</p>
+            </div>
+          </div>
+          <div data-reveal="left" data-delay="240" style="display: grid; gap: 8px 34px; grid-template-columns: minmax(120px, 190px) 1fr; align-items: start; padding: 30px 0; border-top: 1px solid rgba(255,255,255,0.1); border-bottom: 1px solid rgba(255,255,255,0.1); opacity: 0; transform: translateX(-24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);" style-hover="background: rgba(255,255,255,0.02);">
+            <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: 0.1em; color: #6F7681;">2010 — 2014</p>
+            <div style="min-width: 0;">
+              <h3 style="margin: 0; font-size: clamp(22px, 2.6vw, 32px); font-weight: 600; letter-spacing: -0.03em;">SEO Strategist</h3>
+              <p style="margin: 7px 0 0; font-size: 15px; color: #8A9099;">Abc Inc.</p>
+              <p style="margin: 14px 0 0; max-width: 620px; font-size: 16px; line-height: 1.6; color: #B7BEC7;">Optimizing the websites to increase the traffic. Analysis of client's Website, Competitor Analysis and Top Keywords Analysis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" data-screen-label="Projects" style="position: relative; padding: clamp(80px, 11vh, 140px) clamp(20px, 5vw, 64px);">
+      <div style="width: 100%; max-width: 1240px; margin: 0 auto;">
+        <div data-reveal="up" style="display: flex; align-items: baseline; gap: 18px; margin-bottom: 54px; opacity: 0; transform: translateY(20px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.28em; color: #45E0D0;">04 / PROJECTS</span>
+          <span style="flex: 1; height: 1px; background: rgba(255,255,255,0.1);"></span>
+        </div>
+
+        <div style="display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+          <div data-reveal="up" data-tilt="1" style="min-width: 0; padding: 32px; border-radius: 28px; border: 1px solid rgba(255,255,255,0.1); background: linear-gradient(150deg, rgba(77,163,255,0.1), rgba(69,224,208,0.04)); opacity: 0; transform: translateY(24px); transform-style: preserve-3d; transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 400ms cubic-bezier(0.2,0.8,0.2,1);">
+            <p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.26em; text-transform: uppercase; color: #45E0D0;">Featured</p>
+            <h3 style="margin: 0; font-size: clamp(24px, 3vw, 34px); font-weight: 600; letter-spacing: -0.03em;">Project Showcase</h3>
+            <p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: #B7BEC7;">Add your featured project details here to replace this placeholder card.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px;">
+              <span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #C7CED6;">Next.js 14</span>
+              <span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #C7CED6;">React</span>
+              <span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: #C7CED6;">Three.js</span>
+            </div>
+          </div>
+
+          <div data-reveal="up" data-delay="90" style="min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: 32px; border-radius: 28px; border: 1px dashed rgba(255,255,255,0.16); opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #6F7681;">Slot available</p>
+            <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #8A9099;">Send me the real case studies — title, description, stack and links — and they drop straight into this grid.</p>
+            <a href="#contact" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;">Add a project →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" data-screen-label="Contact" style="position: relative; padding: clamp(80px, 11vh, 140px) clamp(20px, 5vw, 64px) 90px; background: linear-gradient(180deg, transparent, rgba(69,224,208,0.05));">
+      <div style="width: 100%; max-width: 1240px; margin: 0 auto;">
+        <div data-reveal="up" style="display: flex; align-items: baseline; gap: 18px; margin-bottom: 54px; opacity: 0; transform: translateY(20px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.28em; color: #45E0D0;">05 / CONTACT</span>
+          <span style="flex: 1; height: 1px; background: rgba(255,255,255,0.1);"></span>
+        </div>
+
+        <div style="display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start;">
+          <div data-reveal="up" style="min-width: 0; opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <h2 style="margin: 0; font-size: clamp(34px, 5.5vw, 68px); line-height: 1; letter-spacing: -0.045em; font-weight: 700;">Get in <span style="background-image: linear-gradient(100deg, #4DA3FF, #45E0D0); -webkit-background-clip: text; background-clip: text; color: transparent;">touch</span></h2>
+            <div style="display: flex; flex-direction: column; gap: 2px; margin-top: 36px;">
+              <div style="display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.09);">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: #6F7681;">Address</span>
+                <span style="font-size: 15px; font-weight: 600;">Richmond hills, Canada</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.09);">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: #6F7681;">Email</span>
+                <a href="mailto:gayancc@gmail.com" style="font-size: 15px; font-weight: 600;">gayancc@gmail.com</a>
+              </div>
+              <div style="display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.09);">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: #6F7681;">Freelance</span>
+                <span style="font-size: 15px; font-weight: 600; color: #45E0D0;">Available</span>
+              </div>
+            </div>
+          </div>
+
+          <form data-reveal="up" data-delay="90" onSubmit="{{ onSubmit }}" style="min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: clamp(24px, 3vw, 38px); border-radius: 30px; border: 1px solid rgba(255,255,255,0.09); background: rgba(255,255,255,0.035); opacity: 0; transform: translateY(24px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <label style="display: flex; flex-direction: column; gap: 9px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8A9099;">
+              Name
+              <input name="name" type="text" required="required" minLength="2" placeholder="Your name" style="width: 100%; padding: 14px 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.12); background: rgba(8,9,12,0.6); color: #EDEFF2; font-family: 'Space Grotesk', sans-serif; font-size: 15px; letter-spacing: 0; text-transform: none; outline: none; transition: border-color 220ms ease;" style-focus="border-color: #45E0D0;" />
+            </label>
+            <label style="display: flex; flex-direction: column; gap: 9px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8A9099;">
+              Email
+              <input name="email" type="email" required="required" placeholder="you@example.com" style="width: 100%; padding: 14px 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.12); background: rgba(8,9,12,0.6); color: #EDEFF2; font-family: 'Space Grotesk', sans-serif; font-size: 15px; letter-spacing: 0; text-transform: none; outline: none; transition: border-color 220ms ease;" style-focus="border-color: #45E0D0;" />
+            </label>
+            <label style="display: flex; flex-direction: column; gap: 9px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8A9099;">
+              Message
+              <textarea name="message" rows="4" required="required" minLength="10" placeholder="What are we building?" style="width: 100%; padding: 14px 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.12); background: rgba(8,9,12,0.6); color: #EDEFF2; font-family: 'Space Grotesk', sans-serif; font-size: 15px; line-height: 1.5; letter-spacing: 0; text-transform: none; outline: none; resize: vertical; transition: border-color 220ms ease;" style-focus="border-color: #45E0D0;"></textarea>
+            </label>
+            <button data-magnetic="1" type="submit" style="margin-top: 6px; padding: 16px 26px; border: none; border-radius: 999px; background: #4DA3FF; color: #05060A; font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; transition: background 220ms ease, box-shadow 320ms ease;" style-hover="background: #45E0D0; box-shadow: 0 14px 42px rgba(69,224,208,0.32);">Send message</button>
+            <p role="status" aria-live="polite" style="margin: 0; min-height: 20px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #45E0D0;">{{ status }}</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="position: relative; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding: 30px clamp(20px, 5vw, 64px); border-top: 1px solid rgba(255,255,255,0.08); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #6F7681;">
+    <span>Gayan Ranasinghe — Technical Lead</span>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px;">
+      <a href="mailto:gayancc@gmail.com" style="color: #8A9099;" style-hover="color: #45E0D0;">gayancc@gmail.com</a>
+      <a href="https://stackoverflow.com/users/301502/gayan?tab=profile" target="_blank" rel="noreferrer" style="color: #8A9099;" style-hover="color: #45E0D0;">Stack Overflow</a>
+      <a href="#top" style="color: #8A9099;" style-hover="color: #45E0D0;">Back to top ↑</a>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = { status: '' };
+
+  componentDidMount() {
+    this.reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.cleanups = [];
+    this.initReveal();
+    this.initTyping();
+    this.initCursor();
+    this.initTilt();
+    this.initScrollSpy();
+  }
+
+  componentWillUnmount() {
+    (this.cleanups || []).forEach((fn) => fn());
+    if (this.io) this.io.disconnect();
+    if (this.typeTimer) clearTimeout(this.typeTimer);
+  }
+
+  show(el) {
+    const d = this.reduced ? 0 : Number(el.dataset.delay || 0);
+    setTimeout(() => {
+      el.style.opacity = '1';
+      el.style.transform = 'none';
+      el.querySelectorAll('[data-bar]').forEach((b) => { b.style.width = b.dataset.bar + '%'; });
+      el.querySelectorAll('[data-ring]').forEach((r) => {
+        const c = 238.76;
+        r.style.strokeDashoffset = String(c - (c * Number(r.dataset.ring)) / 100);
+      });
+    }, d);
+  }
+
+  initReveal() {
+    const els = Array.from(document.querySelectorAll('[data-reveal]'));
+    if (this.reduced || !('IntersectionObserver' in window)) {
+      els.forEach((el) => { el.style.transition = 'none'; this.show(el); });
+      return;
+    }
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        this.show(e.target);
+        this.io.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+    els.forEach((el) => this.io.observe(el));
+    // safety net: never leave content hidden
+    setTimeout(() => els.forEach((el) => { if (el.style.opacity !== '1') this.show(el); }), 4000);
+  }
+
+  initTyping() {
+    const el = document.querySelector('[data-typed]');
+    if (!el) return;
+    const text = 'Technical Lead — C# / .NET — building web platforms.';
+    if (this.reduced) { el.textContent = text; return; }
+    let i = 0;
+    const step = () => {
+      el.textContent = text.slice(0, i);
+      if (i++ <= text.length) this.typeTimer = setTimeout(step, 38);
+    };
+    this.typeTimer = setTimeout(step, 700);
+  }
+
+  initCursor() {
+    const dot = document.querySelector('[data-cursor]');
+    if (!dot || this.reduced || !window.matchMedia('(pointer: fine)').matches) return;
+    let x = 0, y = 0, tx = 0, ty = 0, raf = 0, running = false;
+    const loop = () => {
+      x += (tx - x) * 0.12;
+      y += (ty - y) * 0.12;
+      dot.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+      if (Math.abs(tx - x) > 0.3 || Math.abs(ty - y) > 0.3) { raf = requestAnimationFrame(loop); }
+      else { running = false; }
+    };
+    const move = (e) => {
+      tx = e.clientX; ty = e.clientY;
+      dot.style.opacity = '1';
+      if (!running) { running = true; raf = requestAnimationFrame(loop); }
+    };
+    window.addEventListener('pointermove', move, { passive: true });
+    this.cleanups.push(() => { window.removeEventListener('pointermove', move); cancelAnimationFrame(raf); });
+  }
+
+  initTilt() {
+    if (this.reduced || !window.matchMedia('(pointer: fine)').matches) return;
+    document.querySelectorAll('[data-tilt]').forEach((card) => {
+      const move = (e) => {
+        const r = card.getBoundingClientRect();
+        const rx = ((e.clientY - r.top) / r.height - 0.5) * -8;
+        const ry = ((e.clientX - r.left) / r.width - 0.5) * 8;
+        card.style.transform = 'perspective(900px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) translateY(-4px)';
+      };
+      const leave = () => { card.style.transform = 'none'; };
+      card.addEventListener('pointermove', move);
+      card.addEventListener('pointerleave', leave);
+      this.cleanups.push(() => {
+        card.removeEventListener('pointermove', move);
+        card.removeEventListener('pointerleave', leave);
+      });
+    });
+  }
+
+  initScrollSpy() {
+    const links = Array.from(document.querySelectorAll('[data-nav]'));
+    const sections = links.map((l) => document.getElementById(l.dataset.nav)).filter(Boolean);
+    if (!sections.length) return;
+    let queued = false;
+    const update = () => {
+      queued = false;
+      const y = window.scrollY + window.innerHeight * 0.3;
+      let active = null;
+      sections.forEach((s) => { if (s.offsetTop <= y) active = s.id; });
+      links.forEach((l) => {
+        const on = l.dataset.nav === active;
+        if (l.dataset.nav === 'contact') return;
+        l.style.color = on ? '#EDEFF2' : '#8A9099';
+        l.style.borderBottomColor = on ? '#45E0D0' : 'transparent';
+      });
+    };
+    const onScroll = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    update();
+    this.cleanups.push(() => window.removeEventListener('scroll', onScroll));
+  }
+
+  renderVals() {
+    return {
+      status: this.state.status,
+      onSubmit: (e) => {
+        e.preventDefault();
+        const f = new FormData(e.target);
+        const name = String(f.get('name') || '');
+        const email = String(f.get('email') || '');
+        const message = String(f.get('message') || '');
+        const subject = encodeURIComponent('New message from ' + name);
+        const body = encodeURIComponent(message + '\n\nReply to: ' + email);
+        window.location.href = 'mailto:gayancc@gmail.com?subject=' + subject + '&body=' + body;
+        this.setState({ status: 'Opening your mail client — thanks for reaching out.' });
+        e.target.reset();
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>

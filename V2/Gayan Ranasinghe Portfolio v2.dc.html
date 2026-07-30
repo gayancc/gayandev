@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gayan Ranasinghe — Technical Lead &amp; .NET Engineer</title>
+<meta name="description" content="Portfolio of Gayan Ranasinghe, a Toronto-based Technical Lead specializing in C#, .NET, cloud systems, and practical software delivery.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#06070A"/><circle cx="100" cy="100" r="52" fill="none" stroke="#785AFF" stroke-width="3"/><text x="100" y="118" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#E8FF59" text-anchor="middle">GR</text></svg></template>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  html, body { margin: 0; padding: 0; background: #06070A; }
+  * { box-sizing: border-box; }
+  a { color: #E8FF59; text-decoration: none; }
+  a:hover { color: #FFFFFF; }
+  :focus-visible { outline: 2px solid #E8FF59; outline-offset: 4px; }
+  ::selection { background: #E8FF59; color: #06070A; }
+  @keyframes drift { 0%,100% { transform: translate3d(-3%,0,0) scale(1); } 50% { transform: translate3d(5%,-4%,0) scale(1.14); } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 120ms !important; }
+  }
+</style>
+</helmet>
+
+<div data-root="1" style="position: relative; background: #06070A; color: #F2F4F7; font-family: 'Space Grotesk', system-ui, sans-serif;">
+
+  <a href="#c5" style="position: fixed; left: -9999px; top: 14px; z-index: 200; padding: 10px 18px; background: #E8FF59; color: #06070A; font-weight: 700; border-radius: 999px;" style-focus="left: 14px;">Skip to contact</a>
+
+  <canvas data-field="1" aria-hidden="true" style="position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; opacity: 0.85;"></canvas>
+
+  <div aria-hidden="true" style="position: fixed; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient(60vw 60vw at 18% 12%, rgba(232,255,89,0.10), transparent 62%), radial-gradient(55vw 55vw at 82% 78%, rgba(120,90,255,0.16), transparent 60%); animation: drift 26s ease-in-out infinite;"></div>
+  <div aria-hidden="true" style="position: fixed; inset: 0; z-index: 6; pointer-events: none; opacity: 0.2; background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.14'/%3E%3C/svg%3E&quot;);"></div>
+
+  <div data-cursor="1" aria-hidden="true" style="position: fixed; top: 0; left: 0; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: #E8FF59; mix-blend-mode: difference; pointer-events: none; z-index: 90; opacity: 0; transition: opacity 300ms ease, width 260ms cubic-bezier(0.2,0.8,0.2,1), height 260ms cubic-bezier(0.2,0.8,0.2,1), margin 260ms cubic-bezier(0.2,0.8,0.2,1);"></div>
+
+  <div data-intro="1" style="position: fixed; inset: 0; z-index: 120; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: #06070A; transition: opacity 700ms ease, visibility 700ms ease;">
+    <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #6B7280;">Compiling portfolio</div>
+    <div data-intro-num="1" style="font-family: 'Anton', sans-serif; font-size: clamp(64px, 16vw, 220px); line-height: 0.8; letter-spacing: -0.03em; color: #E8FF59;">000</div>
+    <div data-isegs="1" style="display: flex; gap: 3px; width: min(64vw, 460px); height: 14px;"></div>
+    <div data-ilog="1" style="height: 14px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #4E5560;">init</div>
+  </div>
+
+  <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 60; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px clamp(20px, 4vw, 56px); font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: #8B929C; mix-blend-mode: difference;">
+    <span style="color: #F2F4F7;">Gayan Ranasinghe</span>
+    <span>Technical Lead</span>
+    <a data-magnetic="1" href="mailto:gayancc@gmail.com" style="color: #E8FF59;">gayancc@gmail.com</a>
+  </header>
+
+  <div data-hud-scrim="1" aria-hidden="true" style="position: fixed; left: 0; top: 0; bottom: 0; width: 210px; z-index: 65; pointer-events: none; background: linear-gradient(90deg, rgba(6,7,10,0.92), rgba(6,7,10,0.55) 55%, rgba(6,7,10,0));"></div>
+
+  <nav data-hud="1" aria-label="Chapters" style="position: fixed; left: clamp(14px, 3vw, 40px); top: 50%; transform: translateY(-50%); z-index: 70; display: flex; flex-direction: column; gap: 14px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;">
+    <button data-goto="0" type="button" style="display: flex; align-items: center; gap: 10px; border: none; background: none; padding: 0; cursor: pointer; color: #4E5560; font: inherit; letter-spacing: inherit; text-transform: inherit; transition: color 240ms ease;" style-hover="color: #F2F4F7;"><span data-tick="1" style="display: block; width: 14px; height: 1px; background: currentColor; transition: width 320ms cubic-bezier(0.2,0.8,0.2,1);"></span>01 Intro</button>
+    <button data-goto="1" type="button" style="display: flex; align-items: center; gap: 10px; border: none; background: none; padding: 0; cursor: pointer; color: #4E5560; font: inherit; letter-spacing: inherit; text-transform: inherit; transition: color 240ms ease;" style-hover="color: #F2F4F7;"><span data-tick="1" style="display: block; width: 14px; height: 1px; background: currentColor; transition: width 320ms cubic-bezier(0.2,0.8,0.2,1);"></span>02 About</button>
+    <button data-goto="2" type="button" style="display: flex; align-items: center; gap: 10px; border: none; background: none; padding: 0; cursor: pointer; color: #4E5560; font: inherit; letter-spacing: inherit; text-transform: inherit; transition: color 240ms ease;" style-hover="color: #F2F4F7;"><span data-tick="1" style="display: block; width: 14px; height: 1px; background: currentColor; transition: width 320ms cubic-bezier(0.2,0.8,0.2,1);"></span>03 Signal</button>
+    <button data-goto="3" type="button" style="display: flex; align-items: center; gap: 10px; border: none; background: none; padding: 0; cursor: pointer; color: #4E5560; font: inherit; letter-spacing: inherit; text-transform: inherit; transition: color 240ms ease;" style-hover="color: #F2F4F7;"><span data-tick="1" style="display: block; width: 14px; height: 1px; background: currentColor; transition: width 320ms cubic-bezier(0.2,0.8,0.2,1);"></span>04 Timeline</button>
+    <button data-goto="4" type="button" style="display: flex; align-items: center; gap: 10px; border: none; background: none; padding: 0; cursor: pointer; color: #4E5560; font: inherit; letter-spacing: inherit; text-transform: inherit; transition: color 240ms ease;" style-hover="color: #F2F4F7;"><span data-tick="1" style="display: block; width: 14px; height: 1px; background: currentColor; transition: width 320ms cubic-bezier(0.2,0.8,0.2,1);"></span>05 Work</button>
+    <button data-goto="5" type="button" style="display: flex; align-items: center; gap: 10px; border: none; background: none; padding: 0; cursor: pointer; color: #4E5560; font: inherit; letter-spacing: inherit; text-transform: inherit; transition: color 240ms ease;" style-hover="color: #F2F4F7;"><span data-tick="1" style="display: block; width: 14px; height: 1px; background: currentColor; transition: width 320ms cubic-bezier(0.2,0.8,0.2,1);"></span>06 Contact</button>
+  </nav>
+
+  <div data-rail="1" style="position: fixed; left: 0; right: 0; bottom: 0; height: 76px; z-index: 70; display: flex; align-items: flex-end; padding: 0 clamp(20px, 4vw, 56px) 12px; cursor: ew-resize; background: linear-gradient(180deg, transparent, rgba(6,7,10,0.85) 55%);">
+    <canvas data-wave="1" aria-hidden="true" style="position: absolute; left: 0; bottom: 12px; width: 100%; height: 64px; pointer-events: none;"></canvas>
+    <div data-rail-track="1" style="position: relative; flex: 1; height: 1px; background: rgba(255,255,255,0.14);">
+      <div data-progress="1" style="position: absolute; left: 0; top: -1px; height: 3px; width: 0%; background: linear-gradient(90deg, #785AFF, #E8FF59); box-shadow: 0 0 14px rgba(232,255,89,0.5);"></div>
+      <div data-rtick="0" style="position: absolute; bottom: 0; left: 0%; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 8.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #3A414B; transition: color 300ms ease;"><span style="display: block; width: 1px; height: 9px; background: currentColor;"></span>01</div>
+      <div data-rtick="1" style="position: absolute; bottom: 0; left: 0%; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 8.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #3A414B; transition: color 300ms ease;"><span style="display: block; width: 1px; height: 9px; background: currentColor;"></span>02</div>
+      <div data-rtick="2" style="position: absolute; bottom: 0; left: 0%; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 8.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #3A414B; transition: color 300ms ease;"><span style="display: block; width: 1px; height: 9px; background: currentColor;"></span>03</div>
+      <div data-rtick="3" style="position: absolute; bottom: 0; left: 0%; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 8.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #3A414B; transition: color 300ms ease;"><span style="display: block; width: 1px; height: 9px; background: currentColor;"></span>04</div>
+      <div data-rtick="4" style="position: absolute; bottom: 0; left: 0%; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 8.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #3A414B; transition: color 300ms ease;"><span style="display: block; width: 1px; height: 9px; background: currentColor;"></span>05</div>
+      <div data-rtick="5" style="position: absolute; bottom: 0; left: 100%; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 7px; font-family: 'JetBrains Mono', monospace; font-size: 8.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #3A414B; transition: color 300ms ease;"><span style="display: block; width: 1px; height: 9px; background: currentColor;"></span>06</div>
+      <div data-playhead="1" style="position: absolute; bottom: 12px; left: 0%; transform: translateX(-50%); display: flex; align-items: center; gap: 7px; padding: 5px 10px; background: #E8FF59; color: #06070A; font-family: 'JetBrains Mono', monospace; font-size: 8.5px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; white-space: nowrap;">01 Intro<span data-playpct="1" style="opacity: 0.6;">000</span></div>
+    </div>
+  </div>
+
+  <div data-outer="1" style="position: relative; z-index: 5;">
+    <div data-sticky="1" style="position: sticky; top: 0; height: 100vh; overflow: hidden;">
+      <div data-track="1" style="display: flex; height: 100vh; will-change: transform;">
+
+        <section data-panel="1" id="c0" data-screen-label="01 Intro" style="flex: none; width: 100vw; height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 120px clamp(70px, 9vw, 150px) 90px;">
+          <div data-reveal="up" style="display: flex; align-items: center; gap: 14px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #E8FF59; opacity: 0; transform: translateY(16px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <span style="width: 40px; height: 1px; background: #E8FF59;"></span>Chinthaka Gayan Ranasinghe · gayan.dev
+          </div>
+
+          <h1 style="margin: 22px 0 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(58px, 12.5vw, 210px); line-height: 0.82; letter-spacing: -0.02em; text-transform: uppercase;">
+            <span data-line="1" style="display: block; overflow: hidden;"><span data-char="1" style="display: inline-block;">G</span><span data-char="1" style="display: inline-block;">A</span><span data-char="1" style="display: inline-block;">Y</span><span data-char="1" style="display: inline-block;">A</span><span data-char="1" style="display: inline-block;">N</span></span>
+            <span data-line="1" style="display: block; overflow: hidden; color: transparent; -webkit-text-stroke: 1.5px #F2F4F7;"><span data-char="1" style="display: inline-block;">R</span><span data-char="1" style="display: inline-block;">A</span><span data-char="1" style="display: inline-block;">N</span><span data-char="1" style="display: inline-block;">A</span><span data-char="1" style="display: inline-block;">S</span><span data-char="1" style="display: inline-block;">I</span><span data-char="1" style="display: inline-block;">N</span><span data-char="1" style="display: inline-block;">G</span><span data-char="1" style="display: inline-block;">H</span><span data-char="1" style="display: inline-block;">E</span></span>
+          </h1>
+
+          <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 34px; margin-top: clamp(30px, 5vh, 60px);">
+            <p data-reveal="up" data-delay="240" style="margin: 0; max-width: 460px; font-family: 'JetBrains Mono', monospace; font-size: clamp(12px, 1.3vw, 14px); line-height: 1.8; color: #9AA2AC; opacity: 0; transform: translateY(16px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+              <span data-typed="1" style="color: #F2F4F7;"></span><span style="display: inline-block; width: 8px; height: 1em; margin-left: 3px; vertical-align: -0.12em; background: #E8FF59; animation: blink 1.1s step-end infinite;"></span>
+            </p>
+            <div data-reveal="up" data-delay="320" style="display: flex; flex-wrap: wrap; gap: 10px 22px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0; transform: translateY(16px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+              <a data-magnetic="1" href="https://www.facebook.com/roxcon85" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">Facebook</a>
+              <a data-magnetic="1" href="https://www.linkedin.com/in/gayan85/" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">LinkedIn</a>
+              <a data-magnetic="1" href="https://twitter.com/gayancc" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">Twitter</a>
+              <a data-magnetic="1" href="https://github.com/gayan85" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">GitHub</a>
+              <a data-magnetic="1" href="https://stackoverflow.com/users/301502/gayan?tab=profile" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">Stack Overflow</a>
+              <a data-magnetic="1" href="uploads/CV-GAYAN.pdf" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">Résumé</a>
+            </div>
+          </div>
+
+          <div data-reveal="up" data-delay="420" style="display: flex; align-items: center; gap: 12px; margin-top: clamp(26px, 4vh, 52px); font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.34em; text-transform: uppercase; color: #4E5560; opacity: 0; transform: translateY(16px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            Scroll to travel<span style="display: block; width: 90px; height: 1px; background: linear-gradient(90deg, #4E5560, transparent);"></span>
+          </div>
+        </section>
+
+        <section data-panel="1" id="c1" data-screen-label="02 About" style="flex: none; width: 124vw; height: 100vh; display: flex; align-items: center; gap: clamp(30px, 4vw, 74px); padding: 120px clamp(70px, 9vw, 150px) 90px;">
+          <div data-reveal="up" style="opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1); flex: none; width: min(26vw, 340px);">
+            <div data-rgb="1" style="position: relative; overflow: hidden; border-radius: 4px; border: 1px solid rgba(255,255,255,0.12);">
+              <img src="public/images/me.jpg" alt="Chinthaka Gayan Ranasinghe" style="display: block; width: 100%; height: min(46vh, 400px); object-fit: cover; filter: grayscale(1) contrast(1.15);" />
+              <img data-rgb-layer="1" src="public/images/me.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: screen; filter: grayscale(1) sepia(1) hue-rotate(40deg) saturate(6); opacity: 0.55; transform: translate3d(0,0,0);" />
+              <div style="position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(6,7,10,0.9));"></div>
+              <div style="position: absolute; bottom: 16px; left: 18px; right: 18px; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #C3CAD2;"><span>Lead Software Engineer</span><span style="color: #E8FF59;">Available</span></div>
+            </div>
+            <a data-magnetic="1" href="https://stackexchange.com/users/114702" target="_blank" rel="noreferrer" style="display: block; margin-top: 14px; padding: 14px; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; transition: border-color 240ms ease;" style-hover="border-color: #E8FF59;">
+              <p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">Stack Exchange</p>
+              <img src="https://stackexchange.com/users/flair/114702.png?theme=dark" alt="profile for Gayan on Stack Exchange, a network of free, community-driven Q&amp;A sites" width="208" height="58" style="display: block;" />
+            </a>
+          </div>
+
+          <div style="flex: 1; min-width: 0;">
+            <h2 data-reveal="up" style="opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1); margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 5.6vw, 96px); line-height: 0.88; letter-spacing: -0.02em; text-transform: uppercase;">Lead software<br /><span style="color: transparent; -webkit-text-stroke: 1.5px #785AFF;">engineer.</span></h2>
+            <div style="display: grid; gap: clamp(20px, 3vw, 44px); grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-top: clamp(22px, 4vh, 42px);">
+              <p data-reveal="up" data-delay="80" style="opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1); margin: 0; font-size: clamp(14px, 1.1vw, 17px); line-height: 1.62; color: #B7BEC7; text-wrap: pretty;">Lead software engineer with extensive experience in developing web and computer applications. Expertise in various web-based technologies and coding practices.</p>
+              <p data-reveal="up" data-delay="150" style="opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1); margin: 0; font-size: clamp(14px, 1.1vw, 17px); line-height: 1.62; color: #B7BEC7; text-wrap: pretty;">Proven track record of delivering and maintaining effective web solutions that meet user needs.</p>
+              <div data-reveal="up" data-delay="220" style="opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1); display: flex; flex-direction: column;">
+
+
+                <div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1);"><span style="font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">Email</span><a href="mailto:gayancc@gmail.com" style="font-family: 'JetBrains Mono', monospace; font-size: 11px;">gayancc@gmail.com</a></div>
+                <div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1);"><span style="font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">Web</span><a href="https://gayan.dev" style="font-family: 'JetBrains Mono', monospace; font-size: 11px;">gayan.dev</a></div>
+              </div>
+            </div>
+
+            <div data-reveal="up" data-delay="300" style="opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1); display: flex; flex-wrap: wrap; gap: 9px; margin-top: clamp(20px, 3.5vh, 40px); font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #8B929C;"><span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px;">Software architecture and microservices</span><span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px;">Agile methodologies and continuous improvement</span><span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px;">Code review and system debugging</span><span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px;">System integration and performance monitoring</span><span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px;">Test automation and risk management</span><span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px;">Team leadership and mentoring</span><span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px;">Problem solving and expert programming</span></div>
+
+
+          </div>
+        </section>
+
+        <section data-panel="1" id="c2" data-screen-label="03 Signal" style="flex: none; width: 132vw; height: 100vh; display: flex; flex-direction: column; justify-content: center; gap: clamp(20px, 3vh, 40px); padding: 120px clamp(70px, 9vw, 150px) 90px;">
+          <div data-reveal="up" style="display: flex; align-items: baseline; gap: 20px; opacity: 0; transform: translateY(20px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #E8FF59;">03 / Signal</span>
+            <h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(30px, 4.4vw, 74px); line-height: 1; letter-spacing: -0.02em; text-transform: uppercase;">Skills as levels</h2>
+          </div>
+
+          <div style="display: flex; align-items: center; gap: clamp(26px, 4vw, 72px);">
+
+            <div data-reveal="up" data-orbit-box="1" style="flex: none; position: relative; height: min(44vh, 400px); aspect-ratio: 1; margin: 0 clamp(20px, 3vw, 54px); opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1);">
+              <svg viewBox="0 0 400 400" aria-hidden="true" style="position: absolute; left: 12%; top: 12%; width: 76%; height: 76%; overflow: visible;">
+                <defs>
+                  <linearGradient id="sweepGrad" x1="200" y1="200" x2="200" y2="50" gradientUnits="userSpaceOnUse">
+                    <stop offset="0" style="stop-color: #E8FF59; stop-opacity: 0.5;"></stop>
+                    <stop offset="1" style="stop-color: #E8FF59; stop-opacity: 0;"></stop>
+                  </linearGradient>
+                </defs>
+                <polygon points="200,162.5 237.5,200 200,237.5 162.5,200" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"></polygon>
+                <polygon points="200,125 275,200 200,275 125,200" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"></polygon>
+                <polygon points="200,87.5 312.5,200 200,312.5 87.5,200" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"></polygon>
+                <polygon points="200,50 350,200 200,350 50,200" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"></polygon>
+                <line x1="200" y1="200" x2="200" y2="50" stroke="rgba(255,255,255,0.1)" stroke-width="1"></line>
+                <line x1="200" y1="200" x2="350" y2="200" stroke="rgba(255,255,255,0.1)" stroke-width="1"></line>
+                <line x1="200" y1="200" x2="200" y2="350" stroke="rgba(255,255,255,0.1)" stroke-width="1"></line>
+                <line x1="200" y1="200" x2="50" y2="200" stroke="rgba(255,255,255,0.1)" stroke-width="1"></line>
+                <g data-sweep="1" style="transform-origin: 200px 200px; animation: spin 7s linear infinite;">
+                  <path d="M200 200 L200 50 A150 150 0 0 1 306 94 Z" fill="url(#sweepGrad)"></path>
+                  <line x1="200" y1="200" x2="200" y2="50" stroke="#E8FF59" stroke-width="1.2" opacity="0.8"></line>
+                </g>
+                <g data-grow="1" style="transform-origin: 200px 200px; transform: scale(0.12); opacity: 0; transition: transform 1200ms cubic-bezier(0.16,1,0.3,1), opacity 700ms ease;">
+                  <polygon points="200,65 342.5,200 200,312.5 125,200" fill="rgba(232,255,89,0.14)" stroke="#E8FF59" stroke-width="1.6"></polygon>
+                  <circle cx="200" cy="65" r="4.5" fill="#E8FF59"></circle>
+                  <circle cx="342.5" cy="200" r="4.5" fill="#E8FF59"></circle>
+                  <circle cx="200" cy="312.5" r="4.5" fill="#E8FF59"></circle>
+                  <circle cx="125" cy="200" r="4.5" fill="#E8FF59"></circle>
+                </g>
+              </svg>
+
+              <p style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA2AC; white-space: nowrap;">Database <span style="color: #E8FF59;">90</span></p>
+              <p style="position: absolute; top: 50%; right: -6%; transform: translateY(-50%); margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA2AC; white-space: nowrap;">Backend <span style="color: #E8FF59;">95</span></p>
+              <p style="position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA2AC; white-space: nowrap;">Photoshop <span style="color: #E8FF59;">75</span></p>
+              <p style="position: absolute; top: 50%; left: -6%; transform: translateY(-50%); margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA2AC; white-space: nowrap;">Music <span style="color: #E8FF59;">50</span></p>
+
+              <div data-readout="1" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.24em; text-transform: uppercase; color: #6B7280; pointer-events: none;">Proficiency</div>
+
+              <div data-node="1" data-angle="-90" data-level="90" data-name="C#" style="position: absolute; top: 50%; left: 50%; display: flex; align-items: center; gap: 8px; cursor: default; will-change: transform;">
+                <span style="display: block; width: 26px; height: 26px; flex: none; border-radius: 50%; border: 1px solid #785AFF; background: rgba(120,90,255,0.35); transition: transform 260ms cubic-bezier(0.2,0.8,0.2,1), background 260ms ease;"></span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #C3CAD2; white-space: nowrap;">C# 90</span>
+              </div>
+              <div data-node="1" data-angle="0" data-level="70" data-name="Sql" style="position: absolute; top: 50%; left: 50%; display: flex; align-items: center; gap: 8px; cursor: default; will-change: transform;">
+                <span style="display: block; width: 21px; height: 21px; flex: none; border-radius: 50%; border: 1px solid #785AFF; background: rgba(120,90,255,0.3); transition: transform 260ms cubic-bezier(0.2,0.8,0.2,1), background 260ms ease;"></span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #C3CAD2; white-space: nowrap;">Sql 70</span>
+              </div>
+              <div data-node="1" data-angle="90" data-level="85" data-name="Javascript" style="position: absolute; top: 50%; left: 50%; display: flex; align-items: center; gap: 8px; cursor: default; will-change: transform;">
+                <span style="display: block; width: 25px; height: 25px; flex: none; border-radius: 50%; border: 1px solid #785AFF; background: rgba(120,90,255,0.35); transition: transform 260ms cubic-bezier(0.2,0.8,0.2,1), background 260ms ease;"></span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #C3CAD2; white-space: nowrap;">Javascript 85</span>
+              </div>
+              <div data-node="1" data-angle="180" data-level="60" data-name="Python" style="position: absolute; top: 50%; left: 50%; display: flex; align-items: center; gap: 8px; cursor: default; will-change: transform;">
+                <span style="display: block; width: 20px; height: 20px; flex: none; border-radius: 50%; border: 1px solid #785AFF; background: rgba(120,90,255,0.3); transition: transform 260ms cubic-bezier(0.2,0.8,0.2,1), background 260ms ease;"></span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #C3CAD2; white-space: nowrap;">Python 60</span>
+              </div>
+            </div>
+
+            <div data-reveal="up" data-delay="120" style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: clamp(8px, 1.6vh, 20px); opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1);">
+              <div style="display: flex; justify-content: space-between; gap: 16px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.12); font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase; color: #6B7280;">
+                <span>Coding — signal scope</span><span data-scope-hint="1">Hover a trace to excite it</span>
+              </div>
+              <div data-scope-row="1" data-level="90" data-hue="y" style="position: relative; display: flex; flex-direction: column; gap: 4px; cursor: crosshair;">
+                <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 14px;">
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA2AC;">ASP.NET Core</span>
+                  <span data-scope-val="1" style="font-family: 'Anton', sans-serif; font-size: clamp(18px, 1.9vw, 30px); line-height: 1; color: #E8FF59;">00</span>
+                </div>
+                <canvas data-scope="1" aria-hidden="true" style="display: block; width: 100%; height: clamp(30px, 5.4vh, 56px);"></canvas>
+              </div>
+              <div data-scope-row="1" data-level="55" data-hue="v" style="position: relative; display: flex; flex-direction: column; gap: 4px; cursor: crosshair;">
+                <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 14px;">
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA2AC;">PHP / MySQL</span>
+                  <span data-scope-val="1" style="font-family: 'Anton', sans-serif; font-size: clamp(18px, 1.9vw, 30px); line-height: 1; color: #F2F4F7;">00</span>
+                </div>
+                <canvas data-scope="1" aria-hidden="true" style="display: block; width: 100%; height: clamp(30px, 5.4vh, 56px);"></canvas>
+              </div>
+              <div data-scope-row="1" data-level="85" data-hue="y" style="position: relative; display: flex; flex-direction: column; gap: 4px; cursor: crosshair;">
+                <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 14px;">
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA2AC;">Angular / JavaScript</span>
+                  <span data-scope-val="1" style="font-family: 'Anton', sans-serif; font-size: clamp(18px, 1.9vw, 30px); line-height: 1; color: #E8FF59;">00</span>
+                </div>
+                <canvas data-scope="1" aria-hidden="true" style="display: block; width: 100%; height: clamp(30px, 5.4vh, 56px);"></canvas>
+              </div>
+              <div data-scope-row="1" data-level="85" data-hue="v" style="position: relative; display: flex; flex-direction: column; gap: 4px; cursor: crosshair;">
+                <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 14px;">
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA2AC;">Desktop App Development</span>
+                  <span data-scope-val="1" style="font-family: 'Anton', sans-serif; font-size: clamp(18px, 1.9vw, 30px); line-height: 1; color: #F2F4F7;">00</span>
+                </div>
+                <canvas data-scope="1" aria-hidden="true" style="display: block; width: 100%; height: clamp(30px, 5.4vh, 56px);"></canvas>
+              </div>
+            </div>
+
+          </div>
+
+          <div data-reveal="up" data-delay="260" style="overflow: hidden; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0; transform: translateY(20px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase; color: #6B7280;">Technical skills</p>
+            <div data-marquee="1" style="display: flex; width: max-content; gap: 0; font-family: 'Anton', sans-serif; font-size: clamp(20px, 2.6vw, 40px); text-transform: uppercase; letter-spacing: 0.01em; white-space: nowrap; color: transparent; -webkit-text-stroke: 1px rgba(242,244,247,0.55); animation: ticker 34s linear infinite;">
+              <span style="padding-right: 34px;">ASP.NET Core</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Azure DevOps</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">UI/UX Technologies</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Agile Practices</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Web Services – RESTful</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Web application development</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Unit Testing</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Web and Application Servers (IIS)</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Database design and Programming</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">ASP.NET Core</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Azure DevOps</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">UI/UX Technologies</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Agile Practices</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Web Services – RESTful</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Web application development</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Unit Testing</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Web and Application Servers (IIS)</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span><span style="padding-right: 34px;">Database design and Programming</span><span style="padding-right: 34px; color: #E8FF59; -webkit-text-stroke: 0;">✦</span>
+            </div>
+          </div>
+        </section>
+
+        <section data-panel="1" id="c3" data-screen-label="04 Timeline" style="flex: none; width: 150vw; height: 100vh; display: flex; flex-direction: column; justify-content: center; gap: clamp(20px, 3.5vh, 42px); padding: 120px clamp(70px, 9vw, 150px) 90px;">
+          <div data-reveal="up" style="opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1); display: flex; align-items: baseline; gap: 20px;">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #E8FF59; letter-spacing: 0.32em;">04 / Timeline</span>
+            <h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(30px, 4.4vw, 74px); line-height: 1; letter-spacing: -0.02em; text-transform: uppercase;">2014 → Current</h2>
+          </div>
+
+          <div data-timeline="1" data-reveal="up" style="position: relative; display: flex; flex-direction: column; opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1);">
+            <div data-tl-track="1" style="position: relative; height: 1px; margin-bottom: -15px; background: rgba(255,255,255,0.14);">
+              <div data-tl-fill="1" style="position: absolute; left: 0; top: -1px; width: 0%; height: 3px; background: linear-gradient(90deg, rgba(120,90,255,0.35), #785AFF 55%, #E8FF59); box-shadow: 0 0 18px rgba(232,255,89,0.4); transition: width 2400ms cubic-bezier(0.16,1,0.3,1);"></div>
+              <div data-tl-cursor="1" style="position: absolute; left: 0%; top: -20px; width: 1px; height: 40px; background: linear-gradient(180deg, transparent, #E8FF59, transparent); opacity: 0; transition: left 2400ms cubic-bezier(0.16,1,0.3,1), opacity 500ms ease;"></div>
+            </div>
+            <div style="display: flex; align-items: stretch; padding-top: 15px;">
+              <article style="flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 0 clamp(12px, 1.4vw, 26px) 0 0;">
+                <div data-enode="1" style="display: flex; align-items: center; gap: 11px; height: 30px; opacity: 0; transform: translateX(-16px); transition: opacity 600ms cubic-bezier(0.2,0.8,0.2,1), transform 600ms cubic-bezier(0.2,0.8,0.2,1);">
+                  <span style="display: block; width: 9px; height: 9px; flex: none; border-radius: 50%; background: #06070A; border: 1px solid rgba(255,255,255,0.45);"></span>
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">04/2014 — 11/2015</span>
+                </div>
+                <p style="margin: 16px 0 0; font-family: 'Anton', sans-serif; font-size: clamp(28px, 3.9vw, 70px); line-height: 0.9; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 1.4px rgba(242,244,247,0.7);">2014</p>
+                <h3 style="margin: 16px 0 0; font-size: clamp(15px, 1.35vw, 22px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; color: #C3CAD2;">Software Engineer</h3>
+                <p style="margin: 7px 0 0; font-size: 12px; color: #8B929C;">Creo360 Service</p>
+                <p style="margin: 12px 0 0; font-size: 13px; line-height: 1.55; color: #B7BEC7;">Recommended improvements and designed systems that enhanced application performance. Maintained existing codebase while conducting peer reviews of code changes.</p>
+              </article>
+              <article style="flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 0 clamp(12px, 1.4vw, 26px) 0 0;">
+                <div data-enode="1" style="display: flex; align-items: center; gap: 11px; height: 30px; opacity: 0; transform: translateX(-16px); transition: opacity 600ms cubic-bezier(0.2,0.8,0.2,1), transform 600ms cubic-bezier(0.2,0.8,0.2,1);">
+                  <span style="display: block; width: 9px; height: 9px; flex: none; border-radius: 50%; background: #06070A; border: 1px solid rgba(255,255,255,0.45);"></span>
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">12/2015 — 09/2016</span>
+                </div>
+                <p style="margin: 16px 0 0; font-family: 'Anton', sans-serif; font-size: clamp(28px, 3.9vw, 70px); line-height: 0.9; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 1.4px rgba(242,244,247,0.7);">2015</p>
+                <h3 style="margin: 16px 0 0; font-size: clamp(15px, 1.35vw, 22px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; color: #C3CAD2;">Software Engineer</h3>
+                <p style="margin: 7px 0 0; font-size: 12px; color: #8B929C;">J-Etech International</p>
+                <p style="margin: 12px 0 0; font-size: 13px; line-height: 1.55; color: #B7BEC7;">Recommended system designs that enhanced application performance. Developed web applications utilizing various engineering languages in cross-functional teams.</p>
+              </article>
+              <article style="flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 0 clamp(12px, 1.4vw, 26px) 0 0;">
+                <div data-enode="1" style="display: flex; align-items: center; gap: 11px; height: 30px; opacity: 0; transform: translateX(-16px); transition: opacity 600ms cubic-bezier(0.2,0.8,0.2,1), transform 600ms cubic-bezier(0.2,0.8,0.2,1);">
+                  <span style="display: block; width: 9px; height: 9px; flex: none; border-radius: 50%; background: #06070A; border: 1px solid rgba(255,255,255,0.45);"></span>
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">09/2016 — 10/2019</span>
+                </div>
+                <p style="margin: 16px 0 0; font-family: 'Anton', sans-serif; font-size: clamp(28px, 3.9vw, 70px); line-height: 0.9; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 1.4px rgba(242,244,247,0.7);">2016</p>
+                <h3 style="margin: 16px 0 0; font-size: clamp(15px, 1.35vw, 22px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; color: #C3CAD2;">Tech Lead</h3>
+                <p style="margin: 7px 0 0; font-size: 12px; color: #8B929C;">Empite Solution</p>
+                <p style="margin: 12px 0 0; font-size: 13px; line-height: 1.55; color: #B7BEC7;">Liaised with team members, management, and clients to meet and uphold project standards. Identified risks and developed contingency plans proactively.</p>
+              </article>
+              <article style="flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 0 clamp(12px, 1.4vw, 26px) 0 0;">
+                <div data-enode="1" style="display: flex; align-items: center; gap: 11px; height: 30px; opacity: 0; transform: translateX(-16px); transition: opacity 600ms cubic-bezier(0.2,0.8,0.2,1), transform 600ms cubic-bezier(0.2,0.8,0.2,1);">
+                  <span style="display: block; width: 9px; height: 9px; flex: none; border-radius: 50%; background: #06070A; border: 1px solid rgba(255,255,255,0.45);"></span>
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">10/2019 — 09/2021</span>
+                </div>
+                <p style="margin: 16px 0 0; font-family: 'Anton', sans-serif; font-size: clamp(28px, 3.9vw, 70px); line-height: 0.9; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 1.4px rgba(242,244,247,0.7);">2019</p>
+                <h3 style="margin: 16px 0 0; font-size: clamp(15px, 1.35vw, 22px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; color: #C3CAD2;">Architect and Senior Tech Lead</h3>
+                <p style="margin: 7px 0 0; font-size: 12px; color: #8B929C;">Redberyl IT</p>
+                <p style="margin: 12px 0 0; font-size: 13px; line-height: 1.55; color: #B7BEC7;">Implemented complex application development projects from inception to completion. Monitored system performance, enhancing scalability and reliability.</p>
+              </article>
+              <article style="flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 0 clamp(12px, 1.4vw, 26px) 0 0;">
+                <div data-enode="1" style="display: flex; align-items: center; gap: 11px; height: 30px; opacity: 0; transform: translateX(-16px); transition: opacity 600ms cubic-bezier(0.2,0.8,0.2,1), transform 600ms cubic-bezier(0.2,0.8,0.2,1);">
+                  <span data-now="1" style="display: block; width: 15px; height: 15px; flex: none; border-radius: 50%; background: #E8FF59; border: 1px solid #E8FF59; box-shadow: 0 0 0 6px rgba(232,255,89,0.16), 0 0 26px rgba(232,255,89,0.6);"></span>
+                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #E8FF59;">10/2021 — Current</span>
+                </div>
+                <p style="margin: 16px 0 0; font-family: 'Anton', sans-serif; font-size: clamp(28px, 3.9vw, 70px); line-height: 0.9; letter-spacing: -0.02em; color: #E8FF59;">2021</p>
+                <h3 style="margin: 16px 0 0; font-size: clamp(15px, 1.35vw, 22px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; color: #F2F4F7;">Lead Software Engineer</h3>
+                <p style="margin: 7px 0 0; font-size: 12px; color: #8B929C;">Paymate Software Corporation</p>
+                <p style="margin: 12px 0 0; font-size: 13px; line-height: 1.55; color: #B7BEC7;">Led software development team as architect and senior tech lead. Developed technical architecture aligned with user stories and business requirements.</p>
+              </article>
+            </div>
+          </div>
+
+          <div data-reveal="up" data-delay="600" style="opacity: 0; transform: translateY(24px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1); display: flex; align-items: center; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280; letter-spacing: 0.26em;">
+            <span style="display: block; width: 6px; height: 6px; border-radius: 50%; background: #E8FF59;"></span>Currently — Lead Software Engineer at Paymate Software Corporation
+          </div>
+        </section>
+
+        <section data-panel="1" id="c4" data-screen-label="05 Work" style="position: relative; flex: none; width: 100vw; height: 100vh; display: flex; flex-direction: column; justify-content: center; gap: clamp(20px, 3vh, 38px); padding: 120px clamp(70px, 9vw, 150px) 90px; overflow: hidden;">
+          <p aria-hidden="true" style="position: absolute; bottom: -3vh; left: clamp(40px, 6vw, 110px); margin: 0; font-family: 'Anton', sans-serif; font-size: 26vw; line-height: 0.7; text-transform: uppercase; color: transparent; -webkit-text-stroke: 1px rgba(242,244,247,0.07); pointer-events: none;">Work</p>
+          <div data-reveal="up" style="position: relative; display: flex; align-items: baseline; gap: 20px; opacity: 0; transform: translateY(20px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #E8FF59;">05 / Work</span>
+            <h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(30px, 4.4vw, 74px); line-height: 1; letter-spacing: -0.02em; text-transform: uppercase;">Projects</h2>
+          </div>
+          <div style="position: relative; display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+            <article data-reveal="up" data-tilt="1" style="min-width: 0; padding: clamp(24px, 3vw, 40px); border: 1px solid rgba(255,255,255,0.14); background: linear-gradient(150deg, rgba(232,255,89,0.08), rgba(120,90,255,0.06)); opacity: 0; transform: translateY(26px); transform-style: preserve-3d; transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 400ms cubic-bezier(0.2,0.8,0.2,1);">
+              <p style="margin: 0 0 20px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #E8FF59;">Featured</p>
+              <h3 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(28px, 3.4vw, 52px); line-height: 1; letter-spacing: -0.01em; text-transform: uppercase;">Project Showcase</h3>
+              <p style="margin: 18px 0 0; max-width: 460px; font-size: 15.5px; line-height: 1.6; color: #B7BEC7;">Add your featured project details here to replace this placeholder card.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #C3CAD2;">
+                <span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.16);">Next.js 14</span>
+                <span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.16);">React</span>
+                <span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.16);">Three.js</span>
+              </div>
+            </article>
+            <article data-reveal="up" data-delay="100" style="min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: clamp(24px, 3vw, 40px); border: 1px dashed rgba(255,255,255,0.2); opacity: 0; transform: translateY(26px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1);">
+              <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #6B7280;">Slot available</p>
+              <p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #8B929C;">Send the real case studies — title, description, stack and links — and they drop straight into this grid.</p>
+              <a data-magnetic="1" href="#c5" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;">Add a project →</a>
+            </article>
+          </div>
+        </section>
+
+        <section data-panel="1" id="c5" data-screen-label="06 Contact" style="flex: none; width: 108vw; height: 100vh; display: flex; align-items: center; gap: clamp(30px, 5vw, 90px); padding: 120px clamp(70px, 9vw, 150px) 90px;">
+          <div style="flex: 1; min-width: 0;">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #E8FF59;">06 / Contact</span>
+            <h2 data-reveal="up" style="margin: 18px 0 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(40px, 7.4vw, 128px); line-height: 0.86; letter-spacing: -0.02em; text-transform: uppercase; opacity: 0; transform: translateY(26px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1);">Let's build<br /><span style="color: #E8FF59;">something.</span></h2>
+            <a data-magnetic="1" href="mailto:gayancc@gmail.com" style="display: inline-block; margin-top: clamp(20px, 3vh, 40px); font-family: 'JetBrains Mono', monospace; font-size: clamp(14px, 1.7vw, 24px); letter-spacing: 0.02em; border-bottom: 1px solid currentColor; padding-bottom: 4px;">gayancc@gmail.com</a>
+            <div data-reveal="up" data-delay="140" style="display: flex; flex-direction: column; margin-top: clamp(22px, 4vh, 46px); max-width: 460px; font-family: 'JetBrains Mono', monospace; font-size: 11px; opacity: 0; transform: translateY(22px); transition: opacity 700ms cubic-bezier(0.2,0.8,0.2,1), transform 700ms cubic-bezier(0.2,0.8,0.2,1);">
+
+
+              <div style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.1);"><span style="letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">Web</span><a href="https://gayan.dev" target="_blank" rel="noreferrer" style="font-family: 'JetBrains Mono', monospace;">gayan.dev</a></div>
+              <div style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.1);"><span style="letter-spacing: 0.2em; text-transform: uppercase; color: #6B7280;">Freelance</span><span style="color: #E8FF59;">Available</span></div>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: clamp(20px, 3vh, 38px); font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase;">
+              <a data-magnetic="1" href="https://www.facebook.com/roxcon85" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">Facebook</a>
+              <a data-magnetic="1" href="https://www.linkedin.com/in/gayan85/" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">LinkedIn</a>
+              <a data-magnetic="1" href="https://twitter.com/gayancc" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">Twitter</a>
+              <a data-magnetic="1" href="https://github.com/gayan85" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">GitHub</a>
+              <a data-magnetic="1" href="https://stackoverflow.com/users/301502/gayan?tab=profile" target="_blank" rel="noreferrer" style="color: #8B929C;" style-hover="color: #E8FF59;">Stack Overflow</a>
+            </div>
+          </div>
+
+          <form data-reveal="up" data-delay="100" onSubmit="{{ onSubmit }}" style="flex: none; width: min(38vw, 460px); display: flex; flex-direction: column; gap: 14px; padding: clamp(22px, 2.6vw, 38px); border: 1px solid rgba(255,255,255,0.14); background: rgba(255,255,255,0.03); opacity: 0; transform: translateY(26px); transition: opacity 750ms cubic-bezier(0.2,0.8,0.2,1), transform 750ms cubic-bezier(0.2,0.8,0.2,1);">
+            <label style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #6B7280;">
+              Name
+              <input name="name" type="text" required="required" minLength="2" placeholder="Your name" style="width: 100%; padding: 13px 14px; border: none; border-bottom: 1px solid rgba(255,255,255,0.16); background: transparent; color: #F2F4F7; font-family: 'Space Grotesk', sans-serif; font-size: 15px; letter-spacing: 0; text-transform: none; outline: none; transition: border-color 240ms ease;" style-focus="border-color: #E8FF59;" />
+            </label>
+            <label style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #6B7280;">
+              Email
+              <input name="email" type="email" required="required" placeholder="you@example.com" style="width: 100%; padding: 13px 14px; border: none; border-bottom: 1px solid rgba(255,255,255,0.16); background: transparent; color: #F2F4F7; font-family: 'Space Grotesk', sans-serif; font-size: 15px; letter-spacing: 0; text-transform: none; outline: none; transition: border-color 240ms ease;" style-focus="border-color: #E8FF59;" />
+            </label>
+            <label style="display: flex; flex-direction: column; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: #6B7280;">
+              Message
+              <textarea name="message" rows="3" required="required" minLength="10" placeholder="What are we building?" style="width: 100%; padding: 13px 14px; border: none; border-bottom: 1px solid rgba(255,255,255,0.16); background: transparent; color: #F2F4F7; font-family: 'Space Grotesk', sans-serif; font-size: 15px; line-height: 1.5; letter-spacing: 0; text-transform: none; outline: none; resize: vertical; transition: border-color 240ms ease;" style-focus="border-color: #E8FF59;"></textarea>
+            </label>
+            <button data-magnetic="1" type="submit" style="margin-top: 8px; padding: 15px 24px; border: none; border-radius: 999px; background: #E8FF59; color: #06070A; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; cursor: pointer; transition: background 240ms ease, box-shadow 320ms ease;" style-hover="background: #FFFFFF; box-shadow: 0 16px 44px rgba(232,255,89,0.28);">Send message</button>
+            <p role="status" aria-live="polite" style="margin: 0; min-height: 18px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.1em; color: #E8FF59;">{{ status }}</p>
+          </form>
+        </section>
+
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;scrollMode&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;auto&quot;,&quot;horizontal&quot;,&quot;vertical&quot;],&quot;default&quot;:&quot;auto&quot;,&quot;tsType&quot;:&quot;'auto' | 'horizontal' | 'vertical'&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;introSequence&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;constellation&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;particleCount&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:90,&quot;min&quot;:20,&quot;max&quot;:160,&quot;step&quot;:10,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Motion&quot;}}">
+class Component extends DCLogic {
+  state = { status: '' };
+
+  componentDidMount() {
+    this.reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.fine = window.matchMedia('(pointer: fine)').matches;
+    this.cleanups = [];
+    this.horizontal = false;
+    this.setupLayout();
+    this.initIntro();
+    this.initReveal();
+    this.initTyping();
+    this.initCursor();
+    this.initTilt();
+    this.initRgb();
+    this.initSkills();
+    this.initField();
+  }
+
+  componentWillUnmount() {
+    (this.cleanups || []).forEach((fn) => fn());
+    if (this.io) this.io.disconnect();
+    clearTimeout(this.typeTimer);
+    clearTimeout(this.introTimer);
+    cancelAnimationFrame(this.rafScroll);
+    cancelAnimationFrame(this.rafField);
+  }
+
+  q(sel) { return document.querySelector(sel); }
+  qa(sel) { return Array.from(document.querySelectorAll(sel)); }
+
+  /* ---------- layout: horizontal camera rail, vertical fallback ---------- */
+  setupLayout() {
+    const outer = this.q('[data-outer]');
+    const sticky = this.q('[data-sticky]');
+    const track = this.q('[data-track]');
+    const panels = this.qa('[data-panel]');
+    if (!outer || !track) return;
+    this.outer = outer; this.sticky = sticky; this.track = track; this.panels = panels;
+
+    const mode = (this.props.scrollMode || 'auto');
+    const wantH = mode === 'horizontal' || (mode === 'auto' && window.innerWidth >= 1000 && !this.reduced);
+
+    const applyVertical = () => {
+      this.horizontal = false;
+      outer.style.height = 'auto';
+      sticky.style.position = 'static';
+      sticky.style.height = 'auto';
+      sticky.style.overflow = 'visible';
+      track.style.flexDirection = 'column';
+      track.style.height = 'auto';
+      track.style.transform = 'none';
+      const root = this.q('[data-root]');
+      if (root) root.style.overflowX = 'hidden';
+      track.style.maxWidth = '100vw';
+      track.style.minWidth = '0';
+      track.style.overflowX = 'hidden';
+      panels.forEach((p) => {
+        p.style.width = '100%';
+        p.style.maxWidth = '100vw';
+        p.style.height = 'auto';
+        p.style.minHeight = 'auto';
+        p.style.flexWrap = 'wrap';
+        p.style.padding = '96px clamp(22px, 6vw, 70px)';
+        // top-level composition rows stack vertically — they must never share a line
+        Array.from(p.children).forEach((kid) => {
+          const kcs = getComputedStyle(kid);
+          if (kcs.display === 'flex' && kcs.flexDirection === 'row') {
+            kid.style.flexDirection = 'column';
+            kid.style.alignItems = 'stretch';
+          }
+          Array.from(kid.children).forEach((gk) => {
+            if (gk.hasAttribute('data-orbit-box') || gk.closest('[data-enode]')) return;
+            gk.style.flex = '1 1 auto';
+            gk.style.width = '100%';
+            gk.style.maxWidth = '100%';
+          });
+        });
+        // reflow every nested flex row so nothing forces document width
+        p.querySelectorAll('*').forEach((el) => {
+          const cs = getComputedStyle(el);
+          if (cs.display === 'flex' && cs.flexDirection === 'row' && !el.hasAttribute('data-marquee')) {
+            el.style.flexWrap = 'wrap';
+          }
+          if (cs.flex.indexOf('0 0') === 0 || cs.flexGrow === '0' && cs.flexShrink === '0') {
+            if (el.tagName === 'IMG' || el.hasAttribute('data-col') || el.closest('[data-marquee]')) return;
+            if (el.hasAttribute('data-orbit-box') || el.closest('[data-orbit-box]')) return;
+            // fixed-size dots, ticks and rules keep their authored size
+            if (el.closest('[data-enode]') || el.closest('[data-hud]')) return;
+            if (parseFloat(cs.width) < 44 && parseFloat(cs.height) < 44) return;
+            el.style.flex = '1 1 auto';
+            if (parseFloat(cs.width) > 200) { el.style.width = '100%'; el.style.maxWidth = '100%'; }
+          }
+        });
+        p.querySelectorAll('[data-col]').forEach((c) => { c.style.width = '38px'; });
+        // no single max-content child may define the panel's width
+        p.querySelectorAll('*').forEach((el) => {
+          if (el.closest('[data-marquee]')) return;
+          if (el.hasAttribute('data-orbit-box') || el.closest('[data-orbit-box]')) return;
+          if (el.closest('[data-enode]')) return;
+          el.style.minWidth = '0';
+          if (!el.hasAttribute('data-col')) el.style.maxWidth = '100%';
+        });
+        // timeline: stations stack, each keeps its dot at authored size
+        const tlTrack = p.querySelector('[data-tl-track]');
+        if (tlTrack) { tlTrack.style.display = 'none'; this.tlVertical = true; }
+        const tlRow = p.querySelector('[data-timeline] > div:last-child');
+        if (tlRow) {
+          tlRow.style.flexDirection = 'column';
+          tlRow.style.gap = '26px';
+          tlRow.querySelectorAll('article').forEach((a) => { a.style.padding = '0'; a.style.width = '100%'; });
+        }
+        p.querySelectorAll('[data-enode]').forEach((n) => {
+          n.style.flex = 'none';
+          n.style.width = 'auto';
+          Array.from(n.children).forEach((c) => { c.style.flex = 'none'; c.style.maxWidth = 'none'; });
+        });
+        const rgb = p.querySelector('[data-rgb]');
+        if (rgb && rgb.parentElement) {
+          rgb.parentElement.style.flex = 'none';
+          rgb.parentElement.style.width = 'min(78vw, 340px)';
+          rgb.parentElement.style.maxWidth = '100%';
+          rgb.parentElement.style.margin = '0 auto';
+          const baseImg = rgb.querySelector('img');
+          if (baseImg) { baseImg.style.height = 'auto'; baseImg.style.aspectRatio = '1'; }
+        }
+        const ob = p.querySelector('[data-orbit-box]');
+        if (ob) {
+          ob.style.flex = 'none';
+          ob.style.width = 'min(58vw, 260px)';
+          ob.style.height = 'min(58vw, 260px)';
+          ob.style.margin = '26px auto 46px';
+          const ro = ob.querySelector('[data-readout]');
+          if (ro) ro.style.display = 'none';
+          ob.style.maxWidth = 'none';
+          // no orbiting ring in the fallback: Languages become a static list under the radar
+          this.orbitStatic = true;
+          const list = document.createElement('div');
+          list.style.cssText = "display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:18px auto 0; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#C3CAD2;";
+          ob.querySelectorAll('[data-node]').forEach((n) => {
+            n.style.display = 'none';
+            const t = document.createElement('span');
+            t.textContent = n.dataset.name + ' ' + n.dataset.level;
+            t.style.cssText = 'padding:7px 13px; border:1px solid rgba(120,90,255,0.5); border-radius:999px; background:rgba(120,90,255,0.14);';
+            list.appendChild(t);
+          });
+          ob.insertAdjacentElement('afterend', list);
+          list.style.flex = 'none';
+          list.style.width = '100%';
+          const hint = p.querySelector('[data-scope-hint]');
+          if (hint) hint.textContent = 'Levels';
+        }
+        const mq = p.querySelector('[data-marquee]');
+        if (mq && mq.parentElement) {
+          const wrap = mq.parentElement;
+          wrap.style.width = '100%';
+          wrap.style.maxWidth = '100vw';
+          wrap.style.minWidth = '0';
+          wrap.style.overflow = 'hidden';
+          mq.style.maxWidth = 'none';
+        }
+      });
+      const hud = this.q('[data-hud]');
+      if (hud) hud.style.display = 'none';
+      const scrim = this.q('[data-hud-scrim]');
+      if (scrim) scrim.style.display = 'none';
+      const rail = this.q('[data-rail]');
+      if (rail) { rail.style.cursor = 'default'; rail.style.height = '34px'; }
+      this.qa('[data-rtick]').forEach((t, i) => { t.style.left = (i / 5) * 100 + '%'; });
+      const wv = this.q('[data-wave]');
+      if (wv) wv.style.display = 'none';
+      let prev = window.scrollY, queued = false;
+      const upd = () => {
+        queued = false;
+        const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const p = Math.min(1, window.scrollY / max);
+        let act = 0;
+        panels.forEach((pn, i) => { if (pn.offsetTop <= window.scrollY + window.innerHeight * 0.4) act = i; });
+        const v = window.scrollY - prev; prev = window.scrollY;
+        this.updateRail(p, act, v);
+      };
+      const onS = () => { if (!queued) { queued = true; requestAnimationFrame(upd); } };
+      window.addEventListener('scroll', onS, { passive: true });
+      upd();
+      this.cleanups.push(() => window.removeEventListener('scroll', onS));
+    };
+
+    const applyHorizontal = () => {
+      this.horizontal = true;
+      track.style.maxWidth = 'none';
+      track.style.overflow = 'visible';
+      // content dissolves as it slides under the chapter HUD instead of colliding with it
+      const fade = 'linear-gradient(90deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 54px, rgba(0,0,0,0.35) 112px, #000 190px)';
+      sticky.style.webkitMaskImage = fade;
+      sticky.style.maskImage = fade;
+      sticky.style.maskSize = '100% 100%';
+      sticky.style.webkitMaskSize = '100% 100%';
+      const measure = () => {
+        // sum the panels: scrollWidth can under-report while the stream/fonts settle
+        const sum = panels.reduce((t, p) => t + p.getBoundingClientRect().width, 0);
+        this.trackWidth = Math.max(sum, track.scrollWidth);
+        this.maxX = Math.max(0, this.trackWidth - window.innerWidth);
+        outer.style.height = (window.innerHeight + this.maxX) + 'px';
+        let run = 0;
+        this.offsets = panels.map((p) => {
+          const at = Math.min(run, this.maxX);
+          run += p.getBoundingClientRect().width;
+          return at;
+        });
+        this.railApply && this.railApply();
+      };
+      measure();
+      let rid = 0;
+      const onResize = () => { cancelAnimationFrame(rid); rid = requestAnimationFrame(measure); };
+      window.addEventListener('resize', onResize);
+      [400, 1200, 2600].forEach((t) => setTimeout(measure, t));
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+      if ('ResizeObserver' in window) {
+        const ro = new ResizeObserver(onResize);
+        panels.forEach((p) => ro.observe(p));
+        this.cleanups.push(() => ro.disconnect());
+      }
+      this.cleanups.push(() => window.removeEventListener('resize', onResize));
+
+      let cur = 0, target = 0, last = 0, running = false;
+      const links = this.qa('[data-goto]');
+      this.railTicks(() => this.offsets, () => this.maxX);
+      this.railScrub((p) => window.scrollTo({ top: p * this.maxX, behavior: 'auto' }));
+      const loop = () => {
+        cur += (target - cur) * 0.09;
+        const v = cur - last;
+        last = cur;
+        const skew = Math.max(-5, Math.min(5, v * 0.035));
+        track.style.transform = 'translate3d(' + (-cur) + 'px,0,0) skewX(' + skew + 'deg)';
+        this.scrollVel = v;
+        // active chapter
+        let act = 0;
+        (this.offsets || []).forEach((o, i) => { if (cur >= o - window.innerWidth * 0.4) act = i; });
+        this.updateRail(this.maxX ? cur / this.maxX : 0, act, v);
+        links.forEach((l, i) => {
+          const on = i === act;
+          l.style.color = on ? '#F2F4F7' : '#4E5560';
+          const tick = l.querySelector('[data-tick]');
+          if (tick) tick.style.width = on ? '46px' : '14px';
+        });
+        if (Math.abs(target - cur) > 0.4) { this.rafScroll = requestAnimationFrame(loop); } else { running = false; }
+      };
+      const onScroll = () => {
+        target = Math.min(window.scrollY, this.maxX);
+        if (!running) { running = true; this.rafScroll = requestAnimationFrame(loop); }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      this.cleanups.push(() => window.removeEventListener('scroll', onScroll));
+
+      links.forEach((l, i) => {
+        const go = () => window.scrollTo({ top: (this.offsets || [])[i] || 0, behavior: this.reduced ? 'auto' : 'smooth' });
+        l.addEventListener('click', go);
+        this.cleanups.push(() => l.removeEventListener('click', go));
+      });
+      this.qa('a[href^="#c"]').forEach((a) => {
+        const jump = (e) => {
+          const idx = panels.findIndex((p) => '#' + p.id === a.getAttribute('href'));
+          if (idx < 0) return;
+          e.preventDefault();
+          window.scrollTo({ top: (this.offsets || [])[idx] || 0, behavior: this.reduced ? 'auto' : 'smooth' });
+        };
+        a.addEventListener('click', jump);
+        this.cleanups.push(() => a.removeEventListener('click', jump));
+      });
+    };
+
+    if (wantH) applyHorizontal(); else applyVertical();
+  }
+
+  /* ---------- telemetry rail ---------- */
+  get chapterNames() { return ['01 Intro', '02 About', '03 Signal', '04 Timeline', '05 Work', '06 Contact']; }
+
+  railTicks(getOffsets, getMax) {
+    const apply = () => {
+      const offs = getOffsets() || [];
+      const max = getMax() || 1;
+      this.qa('[data-rtick]').forEach((t, i) => {
+        t.style.left = Math.min(100, ((offs[i] || 0) / max) * 100) + '%';
+      });
+    };
+    apply();
+    this.railApply = apply;
+    setTimeout(apply, 400);
+    window.addEventListener('resize', apply);
+    this.cleanups.push(() => window.removeEventListener('resize', apply));
+  }
+
+  railScrub(seek) {
+    const rail = this.q('[data-rail]');
+    const track = this.q('[data-rail-track]');
+    if (!rail || !track) return;
+    let down = false;
+    const at = (e) => {
+      const r = track.getBoundingClientRect();
+      seek(Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)));
+    };
+    const dn = (e) => { down = true; at(e); };
+    const mv = (e) => { if (down) at(e); };
+    const up = () => { down = false; };
+    rail.addEventListener('pointerdown', dn);
+    window.addEventListener('pointermove', mv);
+    window.addEventListener('pointerup', up);
+    this.cleanups.push(() => {
+      rail.removeEventListener('pointerdown', dn);
+      window.removeEventListener('pointermove', mv);
+      window.removeEventListener('pointerup', up);
+    });
+  }
+
+  updateRail(p, chapter, vel) {
+    const bar = this.q('[data-progress]');
+    const head = this.q('[data-playhead]');
+    const pct = this.q('[data-playpct]');
+    if (bar) bar.style.width = (p * 100).toFixed(2) + '%';
+    if (head) {
+      head.style.left = (p * 100).toFixed(2) + '%';
+      head.style.transform = 'translateX(' + (-p * 100).toFixed(2) + '%)';
+      const name = this.chapterNames[chapter] || this.chapterNames[0];
+      if (head.firstChild && head.firstChild.nodeValue !== name) head.firstChild.nodeValue = name;
+    }
+    if (pct) pct.textContent = String(Math.round(p * 100)).padStart(3, '0');
+    this.qa('[data-rtick]').forEach((t, i) => { t.style.color = i <= chapter ? '#E8FF59' : '#3A414B'; });
+    this.pushWave(vel || 0);
+  }
+
+  pushWave(v) {
+    if (this.reduced) return;
+    const cv = this.q('[data-wave]');
+    if (!cv) return;
+    if (!this.wave) {
+      this.wave = new Array(200).fill(0);
+      const ctx = cv.getContext('2d');
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const size = () => { cv.width = Math.floor(cv.clientWidth * dpr); cv.height = Math.floor(cv.clientHeight * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+      size();
+      window.addEventListener('resize', size);
+      this.cleanups.push(() => window.removeEventListener('resize', size));
+      const draw = () => {
+        const w = cv.clientWidth, h = cv.clientHeight;
+        ctx.clearRect(0, 0, w, h);
+        const n = this.wave.length;
+        ctx.beginPath();
+        for (let i = 0; i < n; i++) {
+          const x = (i / (n - 1)) * w;
+          const a = Math.min(1, this.wave[i] / 60) * (h * 0.8);
+          const y = h - a;
+          if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.strokeStyle = 'rgba(120,90,255,0.75)';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+        ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
+        const g = ctx.createLinearGradient(0, 0, 0, h);
+        g.addColorStop(0, 'rgba(232,255,89,0.16)');
+        g.addColorStop(1, 'rgba(120,90,255,0.02)');
+        ctx.fillStyle = g;
+        ctx.fill();
+        this.wave.push(Math.max(0, (this.waveLast || 0) * 0.86));
+        this.wave.shift();
+        this.waveLast = (this.waveLast || 0) * 0.86;
+        if (this.waveLast > 0.4 || this.waveWake) { this.waveWake = false; this.rafWave = requestAnimationFrame(draw); } else { this.waveOn = false; ctx.clearRect(0, 0, w, h); }
+      };
+      this.drawWave = draw;
+      this.cleanups.push(() => cancelAnimationFrame(this.rafWave));
+    }
+    const a = Math.abs(v);
+    if (a > 0.5) { this.waveLast = Math.max(this.waveLast || 0, a); this.wave[this.wave.length - 1] = this.waveLast; this.waveWake = true; }
+    if (!this.waveOn && (this.waveLast || 0) > 0.4) { this.waveOn = true; this.rafWave = requestAnimationFrame(this.drawWave); }
+  }
+
+  /* ---------- compile intro ---------- */
+  initIntro() {
+    const veil = this.q('[data-intro]');
+    if (!veil) return;
+    const num = this.q('[data-intro-num]');
+    const segHolder = this.q('[data-isegs]');
+    const logEl = this.q('[data-ilog]');
+    const SEG = 26;
+    if (segHolder && !segHolder.children.length) {
+      for (let i = 0; i < SEG; i++) {
+        const s = document.createElement('span');
+        s.style.cssText = 'flex:1; height:100%; background:rgba(255,255,255,0.08); transform-origin:bottom; transition: background 200ms ease, transform 220ms cubic-bezier(0.2,0.8,0.2,1);';
+        segHolder.appendChild(s);
+      }
+    }
+    const logs = ['reading content', 'resolving assets', 'linking sections', 'warming motion', 'ready'];
+    const chars = this.qa('[data-char]');
+    const finish = () => {
+      veil.style.opacity = '0';
+      veil.style.visibility = 'hidden';
+      chars.forEach((c, i) => {
+        setTimeout(() => { c.style.opacity = '1'; c.style.transform = 'none'; }, this.reduced ? 0 : i * 42);
+      });
+    };
+    if (this.props.introSequence === false || this.reduced) {
+      veil.style.display = 'none';
+      chars.forEach((c) => { c.style.opacity = '1'; c.style.transform = 'none'; });
+      return;
+    }
+    chars.forEach((c) => {
+      c.style.opacity = '0';
+      c.style.transform = 'translateY(100%) rotate(6deg)';
+      c.style.transition = 'opacity 620ms cubic-bezier(0.2,0.8,0.2,1), transform 780ms cubic-bezier(0.16,1,0.3,1)';
+    });
+    let n = 0;
+    const tick = () => {
+      n = Math.min(100, n + Math.ceil(Math.random() * 9));
+      if (num) num.textContent = String(n).padStart(3, '0');
+      if (segHolder) {
+        const on = Math.round((n / 100) * SEG);
+        Array.from(segHolder.children).forEach((s, i) => {
+          s.style.background = i < on ? '#E8FF59' : 'rgba(255,255,255,0.08)';
+          s.style.transform = i === on - 1 ? 'scaleY(1.6)' : 'scaleY(1)';
+        });
+      }
+      if (logEl) logEl.textContent = logs[Math.min(logs.length - 1, Math.floor((n / 100) * logs.length))];
+      if (n < 100) { this.introTimer = setTimeout(tick, 60); } else { this.introTimer = setTimeout(finish, 320); }
+    };
+    this.introTimer = setTimeout(tick, 180);
+    setTimeout(finish, 4500);
+  }
+
+  /* ---------- reveals ---------- */
+  show(el) {
+    const d = this.reduced ? 0 : Number(el.dataset.delay || 0);
+    setTimeout(() => {
+      el.style.opacity = '1';
+      el.style.transform = 'none';
+      el.querySelectorAll('[data-col]').forEach((c) => { c.style.height = c.dataset.col + '%'; });
+      el.querySelectorAll('[data-ring]').forEach((r) => {
+        const c = 276.46;
+        r.style.strokeDashoffset = String(c - (c * Number(r.dataset.ring)) / 100);
+      });
+      el.querySelectorAll('[data-grow]').forEach((g) => { g.style.transform = 'none'; g.style.opacity = '1'; });
+      if (el.hasAttribute('data-timeline')) this.runTimeline(el);
+      if (el.querySelector('[data-scope-row]')) this.igniteScopes(el);
+    }, d);
+  }
+
+  initReveal() {
+    const els = this.qa('[data-reveal]');
+    if (this.reduced || !('IntersectionObserver' in window)) {
+      els.forEach((el) => { el.style.transition = 'none'; this.show(el); });
+      return;
+    }
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        this.show(e.target);
+        this.io.unobserve(e.target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 10% 0px 10%' });
+    els.forEach((el) => this.io.observe(el));
+    setTimeout(() => els.forEach((el) => { if (el.style.opacity !== '1') this.show(el); }), 5000);
+  }
+
+  initTyping() {
+    const el = this.q('[data-typed]');
+    if (!el) return;
+    const text = 'Technical Lead — C# / .NET — practical solutions, deployed efficiently.';
+    if (this.reduced) { el.textContent = text; return; }
+    let i = 0;
+    const step = () => {
+      el.textContent = text.slice(0, i);
+      if (i++ <= text.length) this.typeTimer = setTimeout(step, 34);
+    };
+    this.typeTimer = setTimeout(step, 1400);
+  }
+
+  /* ---------- cursor ---------- */
+  initCursor() {
+    const dot = this.q('[data-cursor]');
+    if (!dot || this.reduced || !this.fine) return;
+    let x = 0, y = 0, tx = 0, ty = 0, running = false, raf = 0;
+    const loop = () => {
+      x += (tx - x) * 0.18; y += (ty - y) * 0.18;
+      dot.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+      if (Math.abs(tx - x) > 0.3 || Math.abs(ty - y) > 0.3) raf = requestAnimationFrame(loop); else running = false;
+    };
+    const move = (e) => {
+      tx = e.clientX; ty = e.clientY;
+      this.pointer = { x: e.clientX, y: e.clientY };
+      dot.style.opacity = '1';
+      if (!running) { running = true; raf = requestAnimationFrame(loop); }
+    };
+    window.addEventListener('pointermove', move, { passive: true });
+    this.cleanups.push(() => { window.removeEventListener('pointermove', move); cancelAnimationFrame(raf); });
+
+    const grow = () => { dot.style.width = '76px'; dot.style.height = '76px'; dot.style.margin = '-38px 0 0 -38px'; };
+    const shrink = () => { dot.style.width = '26px'; dot.style.height = '26px'; dot.style.margin = '-13px 0 0 -13px'; };
+    this.qa('a, button, [data-magnetic]').forEach((el) => {
+      el.addEventListener('pointerenter', grow);
+      el.addEventListener('pointerleave', shrink);
+      this.cleanups.push(() => { el.removeEventListener('pointerenter', grow); el.removeEventListener('pointerleave', shrink); });
+    });
+  }
+
+  initTilt() {
+    if (this.reduced || !this.fine) return;
+    this.qa('[data-tilt]').forEach((card) => {
+      const move = (e) => {
+        const r = card.getBoundingClientRect();
+        const rx = ((e.clientY - r.top) / r.height - 0.5) * -7;
+        const ry = ((e.clientX - r.left) / r.width - 0.5) * 7;
+        card.style.transform = 'perspective(1000px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) translateY(-5px)';
+      };
+      const leave = () => { card.style.transform = 'none'; };
+      card.addEventListener('pointermove', move);
+      card.addEventListener('pointerleave', leave);
+      this.cleanups.push(() => { card.removeEventListener('pointermove', move); card.removeEventListener('pointerleave', leave); });
+    });
+  }
+
+  initRgb() {
+    const box = this.q('[data-rgb]');
+    const layer = this.q('[data-rgb-layer]');
+    if (!box || !layer || this.reduced || !this.fine) return;
+    const move = (e) => {
+      const r = box.getBoundingClientRect();
+      const dx = ((e.clientX - r.left) / r.width - 0.5) * 18;
+      const dy = ((e.clientY - r.top) / r.height - 0.5) * 18;
+      layer.style.transform = 'translate3d(' + dx + 'px,' + dy + 'px,0) scale(1.03)';
+      layer.style.opacity = '0.8';
+    };
+    const leave = () => { layer.style.transform = 'translate3d(0,0,0)'; layer.style.opacity = '0.55'; };
+    box.addEventListener('pointermove', move);
+    box.addEventListener('pointerleave', leave);
+    this.cleanups.push(() => { box.removeEventListener('pointermove', move); box.removeEventListener('pointerleave', leave); });
+  }
+
+  /* ---------- skills: radar core, language orbit, coding spectrum ---------- */
+  initSkills() {
+    this.initScopes();
+
+    // language nodes orbiting the radar core
+    const box = this.q('[data-orbit-box]');
+    const nodes = this.qa('[data-node]');
+    if (box && nodes.length && !this.orbitStatic) {
+      const readout = this.q('[data-readout]');
+      const place = (t) => {
+        const R = Math.min(box.clientWidth, box.clientHeight) * (this.orbitRadiusScale || 0.47);
+        nodes.forEach((n) => {
+          const a = (Number(n.dataset.angle) + t) * Math.PI / 180;
+          n.style.transform = 'translate(-50%,-50%) translate(' + (Math.cos(a) * R) + 'px,' + (Math.sin(a) * R) + 'px)';
+        });
+      };
+      place(0);
+      if (!this.reduced) {
+        let t = 0;
+        const loop = () => {
+          if (!this.orbitPaused) t += 0.12;
+          place(t);
+          this.rafOrbit = requestAnimationFrame(loop);
+        };
+        this.rafOrbit = requestAnimationFrame(loop);
+        this.cleanups.push(() => cancelAnimationFrame(this.rafOrbit));
+      }
+      nodes.forEach((n) => {
+        const dot = n.firstElementChild;
+        const enter = () => {
+          this.orbitPaused = true;
+          if (dot) { dot.style.transform = 'scale(1.5)'; dot.style.background = '#785AFF'; }
+          if (readout) { readout.textContent = n.dataset.name + ' · ' + n.dataset.level; readout.style.color = '#F2F4F7'; }
+        };
+        const leave = () => {
+          this.orbitPaused = false;
+          if (dot) { dot.style.transform = 'scale(1)'; dot.style.background = ''; }
+          if (readout) { readout.textContent = 'Proficiency'; readout.style.color = '#6B7280'; }
+        };
+        n.addEventListener('pointerenter', enter);
+        n.addEventListener('pointerleave', leave);
+        this.cleanups.push(() => { n.removeEventListener('pointerenter', enter); n.removeEventListener('pointerleave', leave); });
+      });
+    }
+
+    const mq = this.q('[data-marquee]');
+    if (mq && !this.reduced) {
+      const pause = () => { mq.style.animationPlayState = 'paused'; };
+      const play = () => { mq.style.animationPlayState = 'running'; };
+      mq.addEventListener('pointerenter', pause);
+      mq.addEventListener('pointerleave', play);
+      this.cleanups.push(() => { mq.removeEventListener('pointerenter', pause); mq.removeEventListener('pointerleave', play); });
+    }
+  }
+
+  /* timeline draws from the first role to the current position at Paymate */
+  runTimeline(tl) {
+    if (tl.dataset.done === '1') return;
+    tl.dataset.done = '1';
+    const track = tl.querySelector('[data-tl-track]');
+    const now = tl.querySelector('[data-now]');
+    const fill = tl.querySelector('[data-tl-fill]');
+    const cursor = tl.querySelector('[data-tl-cursor]');
+    const nodes = Array.from(tl.querySelectorAll('[data-enode]'));
+    const target = () => {
+      if (!track || !now) return 100;
+      const tr = track.getBoundingClientRect();
+      const nr = now.getBoundingClientRect();
+      return Math.max(0, Math.min(100, ((nr.left + nr.width - tr.left) / tr.width) * 100));
+    };
+    nodes.forEach((n, i) => {
+      setTimeout(() => { n.style.opacity = '1'; n.style.transform = 'none'; }, this.reduced ? 0 : 260 + i * 380);
+    });
+    if (this.tlVertical) return;
+    const go = () => {
+      const p = target();
+      if (fill) fill.style.width = p + '%';
+      if (cursor) { cursor.style.left = p + '%'; cursor.style.opacity = '1'; }
+    };
+    if (this.reduced) {
+      if (fill) fill.style.transition = 'none';
+      if (cursor) cursor.style.transition = 'none';
+      go();
+      return;
+    }
+    setTimeout(go, 220);
+    // re-measure once layout has settled, and on resize, so the line lands on the node
+    setTimeout(go, 900);
+    setTimeout(go, 2700);
+    const onR = () => {
+      if (fill) fill.style.transition = 'none';
+      if (cursor) cursor.style.transition = 'none';
+      go();
+    };
+    window.addEventListener('resize', onR);
+    this.cleanups.push(() => window.removeEventListener('resize', onR));
+    setTimeout(() => {
+      if (!now) return;
+      now.style.transition = 'box-shadow 900ms ease';
+      let big = true;
+      this.pulse = setInterval(() => {
+        now.style.boxShadow = big
+          ? '0 0 0 12px rgba(232,255,89,0.10), 0 0 34px rgba(232,255,89,0.75)'
+          : '0 0 0 6px rgba(232,255,89,0.16), 0 0 26px rgba(232,255,89,0.6)';
+        big = !big;
+      }, 900);
+      this.cleanups.push(() => clearInterval(this.pulse));
+    }, 2600);
+  }
+
+
+  /* ---------- coding: oscilloscope traces ---------- */
+  initScopes() {
+    const rows = this.qa('[data-scope-row]');
+    if (!rows.length) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    this.scopes = rows.map((row) => {
+      const cv = row.querySelector('[data-scope]');
+      const val = row.querySelector('[data-scope-val]');
+      const level = Number(row.dataset.level);
+      const color = row.dataset.hue === 'v' ? [120, 90, 255] : [232, 255, 89];
+      const o = { row: row, cv: cv, ctx: cv.getContext('2d'), val: val, level: level, color: color, energy: 0, reach: 0, phase: Math.random() * 6, hot: 0 };
+      const size = () => {
+        o.w = cv.clientWidth; o.h = cv.clientHeight;
+        cv.width = Math.floor(o.w * dpr); cv.height = Math.floor(o.h * dpr);
+        o.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        this.drawScope(o);
+      };
+      o.size = size;
+      size();
+      if (!this.reduced && this.fine) {
+        const enter = () => { o.hot = 1; this.wakeScopes(); };
+        const leave = () => { o.hot = 0; };
+        row.addEventListener('pointerenter', enter);
+        row.addEventListener('pointerleave', leave);
+        this.cleanups.push(() => { row.removeEventListener('pointerenter', enter); row.removeEventListener('pointerleave', leave); });
+      }
+      return o;
+    });
+    const onR = () => this.scopes.forEach((o) => o.size());
+    window.addEventListener('resize', onR);
+    this.cleanups.push(() => { window.removeEventListener('resize', onR); cancelAnimationFrame(this.rafScope); });
+  }
+
+  igniteScopes(scope) {
+    if (!this.scopes) return;
+    this.scopes.forEach((o, i) => {
+      if (scope && !scope.contains(o.row)) return;
+      if (this.reduced) { o.reach = 1; o.energy = 0; if (o.val) o.val.textContent = String(o.level); this.drawScope(o); return; }
+      setTimeout(() => { o.energy = 1; o.launch = performance.now(); this.wakeScopes(); }, i * 220);
+    });
+  }
+
+  wakeScopes() {
+    if (this.scopeOn || this.reduced) return;
+    this.scopeOn = true;
+    const frame = (now) => {
+      let alive = false;
+      this.scopes.forEach((o) => {
+        if (o.launch) {
+          const p = Math.min(1, (now - o.launch) / 1100);
+          o.reach = 1 - Math.pow(1 - p, 3);
+          if (o.val) o.val.textContent = String(Math.round(o.level * o.reach)).padStart(2, '0');
+          if (p >= 1) o.launch = 0;
+        }
+        if (o.hot) o.energy = Math.min(1, o.energy + 0.12);
+        else o.energy *= 0.972;
+        o.phase += 0.16 + o.energy * 0.12;
+        this.drawScope(o);
+        if (o.energy > 0.015 || o.launch || o.hot) alive = true;
+      });
+      if (alive) { this.rafScope = requestAnimationFrame(frame); }
+      else { this.scopeOn = false; this.scopes.forEach((o) => { o.energy = 0; this.drawScope(o); }); }
+    };
+    this.rafScope = requestAnimationFrame(frame);
+  }
+
+  drawScope(o) {
+    const ctx = o.ctx, w = o.w, h = o.h;
+    if (!ctx || !w) return;
+    const mid = h / 2;
+    const end = (o.level / 100) * w * o.reach;
+    const full = (o.level / 100) * w;
+    const c = o.color;
+    ctx.clearRect(0, 0, w, h);
+    // graticule
+    ctx.strokeStyle = 'rgba(255,255,255,0.05)';
+    ctx.lineWidth = 1;
+    for (let i = 1; i < 10; i++) {
+      const x = (i / 10) * w;
+      ctx.beginPath(); ctx.moveTo(x, mid - h * 0.3); ctx.lineTo(x, mid + h * 0.3); ctx.stroke();
+    }
+    ctx.beginPath(); ctx.moveTo(full, 0); ctx.lineTo(full, h); ctx.stroke();
+    ctx.strokeStyle = 'rgba(255,255,255,0.09)';
+    ctx.beginPath(); ctx.moveTo(0, mid); ctx.lineTo(w, mid); ctx.stroke();
+    if (end < 1) return;
+    // trace: amplitude damps to zero as it reaches the level mark
+    const amp = h * 0.42 * (0.14 + o.energy * 0.86);
+    ctx.beginPath();
+    for (let x = 0; x <= end; x += 1.5) {
+      const t = x / Math.max(1, full);
+      const env = Math.sin(Math.PI * Math.min(1, t)) * (1 - t * 0.35);
+      const y = mid + Math.sin(x * 0.075 - o.phase) * amp * env
+        + Math.sin(x * 0.021 + o.phase * 0.4) * amp * env * 0.35;
+      if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.strokeStyle = 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',0.95)';
+    ctx.lineWidth = 1.7;
+    ctx.shadowColor = 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',0.85)';
+    ctx.shadowBlur = 10 + o.energy * 16;
+    ctx.stroke();
+    ctx.shadowBlur = 0;
+    // fill under the trace
+    ctx.lineTo(end, mid); ctx.lineTo(0, mid); ctx.closePath();
+    ctx.fillStyle = 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + (0.05 + o.energy * 0.06).toFixed(3) + ')';
+    ctx.fill();
+    // landing node
+    ctx.beginPath(); ctx.arc(end, mid, 3.4, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgb(' + c[0] + ',' + c[1] + ',' + c[2] + ')';
+    ctx.shadowColor = 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',0.9)';
+    ctx.shadowBlur = 14; ctx.fill(); ctx.shadowBlur = 0;
+    ctx.beginPath(); ctx.arc(end, mid, 8 + o.energy * 5, 0, Math.PI * 2);
+    ctx.strokeStyle = 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + (0.25 + o.energy * 0.35).toFixed(3) + ')';
+    ctx.lineWidth = 1; ctx.stroke();
+  }
+
+  /* ---------- constellation field ---------- */
+  initField() {
+    const cv = this.q('[data-field]');
+    if (!cv) return;
+    if (this.reduced || this.props.constellation === false) { cv.style.display = 'none'; return; }
+    const ctx = cv.getContext('2d');
+    let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const density = Math.max(20, Math.min(160, Number(this.props.particleCount) || 90));
+    let pts = [];
+    const build = () => {
+      w = window.innerWidth; h = window.innerHeight;
+      cv.width = Math.floor(w * dpr); cv.height = Math.floor(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const n = Math.round(density * Math.min(1.4, (w * h) / (1440 * 900)));
+      pts = new Array(n).fill(0).map(() => ({
+        x: Math.random() * w, y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.22, vy: (Math.random() - 0.5) * 0.22,
+      }));
+    };
+    build();
+    let rid = 0;
+    const onResize = () => { cancelAnimationFrame(rid); rid = requestAnimationFrame(build); };
+    window.addEventListener('resize', onResize);
+    this.cleanups.push(() => window.removeEventListener('resize', onResize));
+
+    const frame = () => {
+      ctx.clearRect(0, 0, w, h);
+      const p = this.pointer;
+      const drag = Math.max(-14, Math.min(14, (this.scrollVel || 0) * 0.06));
+      for (let i = 0; i < pts.length; i++) {
+        const a = pts[i];
+        a.x += a.vx - drag * 0.06; a.y += a.vy;
+        if (a.x < -20) a.x = w + 20; if (a.x > w + 20) a.x = -20;
+        if (a.y < -20) a.y = h + 20; if (a.y > h + 20) a.y = -20;
+        if (p) {
+          const dx = a.x - p.x, dy = a.y - p.y, d2 = dx * dx + dy * dy;
+          if (d2 < 26000 && d2 > 1) { const f = (26000 - d2) / 26000 * 0.9; a.x += (dx / Math.sqrt(d2)) * f; a.y += (dy / Math.sqrt(d2)) * f; }
+        }
+        ctx.beginPath();
+        ctx.arc(a.x, a.y, 1.15, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(232,255,89,0.5)';
+        ctx.fill();
+        for (let j = i + 1; j < pts.length; j++) {
+          const b = pts[j];
+          const dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy;
+          if (d2 < 14000) {
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
+            ctx.strokeStyle = 'rgba(160,170,190,' + (0.16 * (1 - d2 / 14000)).toFixed(3) + ')';
+            ctx.lineWidth = 0.6;
+            ctx.stroke();
+          }
+        }
+      }
+      this.rafField = requestAnimationFrame(frame);
+    };
+    this.rafField = requestAnimationFrame(frame);
+  }
+
+  renderVals() {
+    return {
+      status: this.state.status,
+      onSubmit: (e) => {
+        e.preventDefault();
+        const f = new FormData(e.target);
+        const name = String(f.get('name') || '');
+        const email = String(f.get('email') || '');
+        const message = String(f.get('message') || '');
+        window.location.href = 'mailto:gayancc@gmail.com?subject=' +
+          encodeURIComponent('New message from ' + name) + '&body=' +
+          encodeURIComponent(message + '\n\nReply to: ' + email);
+        this.setState({ status: 'Opening your mail client — thanks for reaching out.' });
+        e.target.reset();
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>
