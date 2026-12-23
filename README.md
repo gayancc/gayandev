@@ -49,3 +49,7 @@ Pull requests from branches in this repository receive Firebase preview channels
 
 The GitHub repository must retain the
 `FIREBASE_SERVICE_ACCOUNT_VCARDGAYANDEV` Actions secret.
+
+Cloudflare can serve the same `site/` folder through Workers Builds, configured by
+`wrangler.jsonc` and `site/_headers`. Change response headers in both `_headers` and
+`firebase.json`.
